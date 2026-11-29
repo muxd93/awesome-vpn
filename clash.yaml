@@ -5,97 +5,7 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🇩🇪 Germany [GH:Surfboardv2ra]
-  type: vless
-  server: 169.40.42.231
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  client-fingerprint: chrome
-- name: 🇺🇸 United States/New York [GH:barry-far/V2r]
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  client-fingerprint: chrome
 - name: 🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro]
-  type: vless
-  server: 172.233.142.149
-  port: 443
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
-  type: vless
-  server: 172.236.227.60
-  port: 443
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 United States/Los Angeles [GH:ermaozi/get_s] #2'
-  type: vless
-  server: 172.236.231.45
-  port: 443
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  reality-opts:
-    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-    short-id: 8353867a
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇩🇪 Germany [GH:Surfboardv2ra] #2'
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: yahoo.com
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  client-fingerprint: chrome
-- name: '🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro] #2'
   type: vless
   server: 172.235.36.11
   port: 443
@@ -112,96 +22,125 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 United States/Los Angeles [GH:Surfboardv2ra]
+- name: '🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro] #2'
   type: vless
-  server: 172.233.139.212
+  server: 172.233.142.149
   port: 443
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
+  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   udp: true
   tls: true
   servername: itunes.apple.com
   reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
+    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
+    short-id: 4206512a
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 United States/Redondo Beach [GH:Surfboardv2ra]
+- name: 🇺🇸 United States/New York [GH:barry-far/V2r]
   type: vless
-  server: 38.145.220.193
+  server: 45.144.112.55
   port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
+  type: vless
+  server: 172.236.241.130
+  port: 443
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇩🇪 Germany [GH:Surfboardv2ra]
+  type: vless
+  server: 169.40.42.90
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: 🇨🇦 Canada/Toronto [GH:Surfboardv2ra]
+  type: vless
+  server: 209.200.246.148
+  port: 443
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
   udp: true
   flow: xtls-rprx-vision
   tls: true
   servername: www.cloudflare.com
   reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
   client-fingerprint: chrome
-- name: 🇺🇸 United States/Hillsboro [GH:Surfboardv2ra]
+- name: 🇺🇸 United States [GH:Surfboardv2ra]
   type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 166.0.25.92
+  port: 443
+  uuid: ea240abb-cbff-4250-a7e2-81fead273be4
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: fuck.rkn
+  servername: www.amazon.com
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-- name: 🇳🇱 The Netherlands/Haarlem [GH:Surfboardv2ra]
-  type: vless
-  server: 51.158.206.96
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-- name: 🇫🇷 France/Paris [GH:Surfboardv2ra]
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
+    public-key: sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs
+    short-id: f616956add605348
   client-fingerprint: chrome
 - name: 🇺🇸 United States/San Francisco [GH:Surfboardv2ra]
   type: vless
-  server: leviko-us6278.shopingggg.ir
-  port: 8443
+  server: 8.6.112.86
+  port: 443
   uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   udp: true
   tls: true
   servername: freeceshi6.frii.site
   network: ws
   ws-opts:
-    path: /
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
-- name: 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
+- name: '🇺🇸 United States/San Francisco [GH:Surfboardv2ra] #2'
   type: vless
-  server: 216.106.185.158
+  server: 188.114.98.0
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
   udp: true
   tls: true
-  servername: kuruish.org
+  servername: freeceshi6.frii.site
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: freeceshi6.frii.site
+- name: 🇯🇵 Japan/Tokyo [GH:ermaozi/get_s]
+  type: ss
+  server: 149.22.87.204
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
 - name: 🇺🇸 United States/Phoenix [GH:Mahdi0024/Pro]
   type: vmess
   server: 129.146.77.248
@@ -213,57 +152,51 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-    headers:
-      Host: 129.146.77.248
-- name: 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
+- name: '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #2'
   type: ss
-  server: 158.173.24.73
+  server: 149.22.87.240
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
   udp: true
-- name: 🇯🇵 Japan/Tokyo [GH:ermaozi/get_s]
+- name: 🇺🇸 United States/New York [GH:Surfboardv2ra]
   type: ss
-  server: 149.22.87.204
+  server: 37.19.198.244
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
   udp: true
-- name: 🇺🇸 United States/Chicago [GH:Surfboardv2ra]
+- name: '🇺🇸 United States/New York [GH:Surfboardv2ra] #2'
   type: ss
-  server: 67.220.73.247
+  server: 37.19.198.236
   port: 443
-  password: DGjtV63aPW3E
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
+- name: '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #3'
+  type: ss
+  server: 149.22.87.241
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
+- name: 🇬🇧 United Kingdom [GH:ermaozi/get_s]
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   cipher: chacha20-ietf-poly1305
   udp: true
-- name: 🇺🇸 United States/Atlanta [GH:Surfboardv2ra]
-  type: vmess
-  server: 38.22.17.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: 🇮🇹 Italy/Milan [GH:Surfboardv2ra]
+- name: 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
   type: ss
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+  server: 49.51.39.148
+  port: 443
+  password: LCvps-199-168-136-193-bak8443
+  cipher: chacha20-ietf-poly1305
   udp: true
-- name: 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
+- name: 🇬🇧 United Kingdom/City of London [GH:ermaozi/get_s]
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- name: '🇬🇧 United Kingdom/London [GH:ermaozi/get_s] #2'
-  type: ss
-  server: 198.244.202.215
+  server: 142.202.51.22
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -277,7 +210,14 @@ proxies:
   udp: true
 - name: 🇫🇷 France/Paris [GH:ermaozi/get_s]
   type: ss
-  server: 167.17.64.175
+  server: 38.109.228.110
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+- name: 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
+  type: ss
+  server: 202.50.253.54
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -291,87 +231,38 @@ proxies:
   udp: true
 - name: '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #3'
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.36
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
 - name: '🇫🇷 France/Paris [GH:ermaozi/get_s] #2'
   type: ss
-  server: 23.162.152.22
+  server: 172.99.189.142
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
-- name: 🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s]
+- name: 🇬🇧 United Kingdom/Manchester [GH:Surfboardv2ra]
   type: ss
-  server: 23.166.88.127
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+  server: 141.98.101.179
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
   udp: true
-- name: '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #4'
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- name: '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #5'
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- name: '🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s] #2'
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- name: 🇺🇸 United States [GH:Surfboardv2ra]
+- name: '🇺🇸 United States [GH:Surfboardv2ra] #2'
   type: ss
   server: 40.160.86.43
   port: 8388
   password: itzvpn@321
   cipher: aes-256-gcm
   udp: true
-- name: 🇬🇧 United Kingdom [GH:Surfboardv2ra]
+- name: 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
   type: ss
-  server: 82.38.31.208
-  port: 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  cipher: chacha20-ietf-poly1305
-  udp: true
-- name: '🇬🇧 United Kingdom [GH:Surfboardv2ra] #2'
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  cipher: chacha20-ietf-poly1305
-  udp: true
-- name: 🇬🇧 United Kingdom [GH:ermaozi/get_s]
-  type: ss
-  server: 82.38.31.207
-  port: 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  cipher: chacha20-ietf-poly1305
-  udp: true
-- name: 🇨🇦 Canada [GH:ermaozi/get_s]
-  type: ss
-  server: 51.222.136.236
-  port: 8882
-  password: kDWvXYZoTBcGkC4
+  server: 198.244.201.129
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-  udp: true
-- name: '🇬🇧 United Kingdom [GH:Surfboardv2ra] #3'
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  cipher: chacha20-ietf-poly1305
   udp: true
 - name: 🇳🇱 The Netherlands [GH:ermaozi/get_s]
   type: ss
@@ -380,40 +271,41 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   cipher: chacha20-ietf-poly1305
   udp: true
-- name: '🇺🇸 United States/Atlanta [GH:Surfboardv2ra] #2'
+- name: 🇺🇸 United States/Reston [GH:barry-far/V2r]
   type: ss
-  server: 149.40.57.135
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-- name: 🇺🇸 United States [GH:ermaozi/get_s]
-  type: ss
-  server: 209.248.57.105
+  server: 135.148.42.13
   port: 8388
-  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
+  password: itzvpn@321
   cipher: aes-256-gcm
   udp: true
-- name: '🇫🇷 France/Paris [GH:ermaozi/get_s] #3'
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+- name: '🇨🇦 Canada/Toronto [GH:Surfboardv2ra] #2'
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-- name: '🇬🇧 United Kingdom [GH:Surfboardv2ra] #4'
+- name: 🇬🇧 United Kingdom [GH:Surfboardv2ra]
   type: ss
-  server: 82.38.31.198
+  server: 82.38.31.183
   port: 8080
   password: k1dBOmOB4oqi7Ump37a1bQ
   cipher: chacha20-ietf-poly1305
   udp: true
-- name: '🇬🇧 United Kingdom [GH:ermaozi/get_s] #2'
+- name: 🇯🇵 Japan/Tokyo [GH:Surfboardv2ra]
   type: ss
-  server: 82.38.31.49
-  port: 8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  cipher: chacha20-ietf-poly1305
+  server: 8.209.236.164
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+- name: 🇨🇦 Canada [GH:ermaozi/get_s]
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  password: cdBIDV42DCwnfIN
+  cipher: aes-256-gcm
   udp: true
 proxy-groups:
 - name: PROXY
@@ -421,95 +313,75 @@ proxy-groups:
   proxies:
   - Auto
   - DIRECT
-  - 🇩🇪 Germany [GH:Surfboardv2ra]
-  - 🇺🇸 United States/New York [GH:barry-far/V2r]
   - 🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro]
-  - 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
-  - '🇺🇸 United States/Los Angeles [GH:ermaozi/get_s] #2'
-  - '🇩🇪 Germany [GH:Surfboardv2ra] #2'
   - '🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro] #2'
-  - 🇺🇸 United States/Los Angeles [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Redondo Beach [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Hillsboro [GH:Surfboardv2ra]
-  - 🇳🇱 The Netherlands/Haarlem [GH:Surfboardv2ra]
-  - 🇫🇷 France/Paris [GH:Surfboardv2ra]
+  - 🇺🇸 United States/New York [GH:barry-far/V2r]
+  - 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
+  - 🇩🇪 Germany [GH:Surfboardv2ra]
+  - 🇨🇦 Canada/Toronto [GH:Surfboardv2ra]
+  - 🇺🇸 United States [GH:Surfboardv2ra]
   - 🇺🇸 United States/San Francisco [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Phoenix [GH:Mahdi0024/Pro]
-  - 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
+  - '🇺🇸 United States/San Francisco [GH:Surfboardv2ra] #2'
   - 🇯🇵 Japan/Tokyo [GH:ermaozi/get_s]
-  - 🇺🇸 United States/Chicago [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Atlanta [GH:Surfboardv2ra]
-  - 🇮🇹 Italy/Milan [GH:Surfboardv2ra]
-  - 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
-  - '🇬🇧 United Kingdom/London [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/Phoenix [GH:Mahdi0024/Pro]
+  - '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/New York [GH:Surfboardv2ra]
+  - '🇺🇸 United States/New York [GH:Surfboardv2ra] #2'
+  - '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #3'
+  - 🇬🇧 United Kingdom [GH:ermaozi/get_s]
+  - 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
+  - 🇬🇧 United Kingdom/City of London [GH:ermaozi/get_s]
   - 🇦🇪 United Arab Emirates [GH:ermaozi/get_s]
   - 🇫🇷 France/Paris [GH:ermaozi/get_s]
+  - 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
   - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #2'
   - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #3'
   - '🇫🇷 France/Paris [GH:ermaozi/get_s] #2'
-  - 🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s]
-  - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #4'
-  - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #5'
-  - '🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s] #2'
-  - 🇺🇸 United States [GH:Surfboardv2ra]
-  - 🇬🇧 United Kingdom [GH:Surfboardv2ra]
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #2'
-  - 🇬🇧 United Kingdom [GH:ermaozi/get_s]
-  - 🇨🇦 Canada [GH:ermaozi/get_s]
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #3'
+  - 🇬🇧 United Kingdom/Manchester [GH:Surfboardv2ra]
+  - '🇺🇸 United States [GH:Surfboardv2ra] #2'
+  - 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
   - 🇳🇱 The Netherlands [GH:ermaozi/get_s]
-  - '🇺🇸 United States/Atlanta [GH:Surfboardv2ra] #2'
-  - 🇺🇸 United States [GH:ermaozi/get_s]
-  - '🇫🇷 France/Paris [GH:ermaozi/get_s] #3'
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #4'
-  - '🇬🇧 United Kingdom [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/Reston [GH:barry-far/V2r]
+  - '🇨🇦 Canada/Toronto [GH:Surfboardv2ra] #2'
+  - 🇬🇧 United Kingdom [GH:Surfboardv2ra]
+  - 🇯🇵 Japan/Tokyo [GH:Surfboardv2ra]
+  - 🇨🇦 Canada [GH:ermaozi/get_s]
 - name: Auto
   type: url-test
   proxies:
-  - 🇩🇪 Germany [GH:Surfboardv2ra]
-  - 🇺🇸 United States/New York [GH:barry-far/V2r]
   - 🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro]
-  - 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
-  - '🇺🇸 United States/Los Angeles [GH:ermaozi/get_s] #2'
-  - '🇩🇪 Germany [GH:Surfboardv2ra] #2'
   - '🇺🇸 United States/Los Angeles [GH:Mahdi0024/Pro] #2'
-  - 🇺🇸 United States/Los Angeles [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Redondo Beach [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Hillsboro [GH:Surfboardv2ra]
-  - 🇳🇱 The Netherlands/Haarlem [GH:Surfboardv2ra]
-  - 🇫🇷 France/Paris [GH:Surfboardv2ra]
+  - 🇺🇸 United States/New York [GH:barry-far/V2r]
+  - 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
+  - 🇩🇪 Germany [GH:Surfboardv2ra]
+  - 🇨🇦 Canada/Toronto [GH:Surfboardv2ra]
+  - 🇺🇸 United States [GH:Surfboardv2ra]
   - 🇺🇸 United States/San Francisco [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Phoenix [GH:Mahdi0024/Pro]
-  - 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
+  - '🇺🇸 United States/San Francisco [GH:Surfboardv2ra] #2'
   - 🇯🇵 Japan/Tokyo [GH:ermaozi/get_s]
-  - 🇺🇸 United States/Chicago [GH:Surfboardv2ra]
-  - 🇺🇸 United States/Atlanta [GH:Surfboardv2ra]
-  - 🇮🇹 Italy/Milan [GH:Surfboardv2ra]
-  - 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
-  - '🇬🇧 United Kingdom/London [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/Phoenix [GH:Mahdi0024/Pro]
+  - '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/New York [GH:Surfboardv2ra]
+  - '🇺🇸 United States/New York [GH:Surfboardv2ra] #2'
+  - '🇯🇵 Japan/Tokyo [GH:ermaozi/get_s] #3'
+  - 🇬🇧 United Kingdom [GH:ermaozi/get_s]
+  - 🇺🇸 United States/Santa Clara [GH:Surfboardv2ra]
+  - 🇬🇧 United Kingdom/City of London [GH:ermaozi/get_s]
   - 🇦🇪 United Arab Emirates [GH:ermaozi/get_s]
   - 🇫🇷 France/Paris [GH:ermaozi/get_s]
+  - 🇮🇹 Italy/Milan [GH:ermaozi/get_s]
   - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #2'
   - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #3'
   - '🇫🇷 France/Paris [GH:ermaozi/get_s] #2'
-  - 🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s]
-  - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #4'
-  - '🇮🇹 Italy/Milan [GH:ermaozi/get_s] #5'
-  - '🇨🇭 Switzerland/Zurich [GH:ermaozi/get_s] #2'
-  - 🇺🇸 United States [GH:Surfboardv2ra]
-  - 🇬🇧 United Kingdom [GH:Surfboardv2ra]
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #2'
-  - 🇬🇧 United Kingdom [GH:ermaozi/get_s]
-  - 🇨🇦 Canada [GH:ermaozi/get_s]
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #3'
+  - 🇬🇧 United Kingdom/Manchester [GH:Surfboardv2ra]
+  - '🇺🇸 United States [GH:Surfboardv2ra] #2'
+  - 🇬🇧 United Kingdom/London [GH:ermaozi/get_s]
   - 🇳🇱 The Netherlands [GH:ermaozi/get_s]
-  - '🇺🇸 United States/Atlanta [GH:Surfboardv2ra] #2'
-  - 🇺🇸 United States [GH:ermaozi/get_s]
-  - '🇫🇷 France/Paris [GH:ermaozi/get_s] #3'
-  - '🇬🇧 United Kingdom [GH:Surfboardv2ra] #4'
-  - '🇬🇧 United Kingdom [GH:ermaozi/get_s] #2'
+  - 🇺🇸 United States/Reston [GH:barry-far/V2r]
+  - '🇨🇦 Canada/Toronto [GH:Surfboardv2ra] #2'
+  - 🇬🇧 United Kingdom [GH:Surfboardv2ra]
+  - 🇯🇵 Japan/Tokyo [GH:Surfboardv2ra]
+  - 🇨🇦 Canada [GH:ermaozi/get_s]
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
