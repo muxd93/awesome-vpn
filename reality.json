@@ -1,11 +1,11 @@
 {
   "outbounds": [
     {
-      "tag": "United States/Los Angeles [GH:Mahdi0024/Pro]",
+      "tag": "United States/Los Angeles [GH:ermaozi/get_s]",
       "type": "vless",
-      "server": "172.233.142.149",
+      "server": "172.236.241.130",
       "server_port": 443,
-      "uuid": "61e3954d-0d66-4b69-b6cd-9b4fc2352303",
+      "uuid": "21117a67-21c2-4e2a-ba8f-bc49e23b0ae8",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -13,8 +13,8 @@
         "server_name": "itunes.apple.com",
         "reality": {
           "enabled": true,
-          "public_key": "f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY",
-          "short_id": "4206512a"
+          "public_key": "ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs",
+          "short_id": "51ecfe9e"
         },
         "utls": {
           "enabled": true,
@@ -30,7 +30,7 @@
       }
     },
     {
-      "tag": "United States/New York [GH:barry-far/V2r]",
+      "tag": "United States/New York [GH:Surfboardv2ra]",
       "type": "vless",
       "server": "45.144.112.55",
       "server_port": 443,
@@ -47,51 +47,66 @@
           "short_id": "c39cc7310a"
         },
         "utls": {
-          "enabled": true
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "United States [GH:Surfboardv2ra]",
+      "tag": "United States/Los Angeles [GH:ermaozi/get_s] #2",
       "type": "vless",
-      "server": "205.186.112.19",
+      "server": "172.235.51.71",
       "server_port": 443,
-      "uuid": "f1a04d4c-56b3-4f93-a4ec-91a5039a48bd",
+      "uuid": "3c17ead6-201a-4fba-8246-6327b911a1be",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "www.amazon.com",
+        "server_name": "itunes.apple.com",
         "reality": {
           "enabled": true,
-          "public_key": "cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY",
-          "short_id": "cce23a6bce3bc925"
-        },
-        "utls": {
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "United States/North Bergen [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "159.89.87.21",
-      "server_port": 28190,
-      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "aws.amazon.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
+          "public_key": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+          "short_id": "4bf84b30"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "tag": "United States/Los Angeles [GH:ermaozi/get_s] #3",
+      "type": "vless",
+      "server": "172.235.32.253",
+      "server_port": 443,
+      "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "itunes.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA",
+          "short_id": "ac184496"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
         }
       }
     }
