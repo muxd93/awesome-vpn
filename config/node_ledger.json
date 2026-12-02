@@ -2,33 +2,33 @@
   "nodes": {
     "vmess://104.21.82.183:8880": {
       "first_seen_at": "2026-09-05T06:42:24.872105+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134831+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081879+00:00",
       "consecutive_passes": 0,
-      "total_checks": 89,
+      "total_checks": 90,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "hysteria2://54.213.89.22:443": {
       "first_seen_at": "2026-09-05T06:42:24.872127+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135067+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081987+00:00",
       "consecutive_passes": 0,
-      "total_checks": 85,
+      "total_checks": 86,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "hysteria2://181.214.99.162:35000": {
       "first_seen_at": "2026-09-05T06:42:24.872144+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134697+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081885+00:00",
       "consecutive_passes": 0,
-      "total_checks": 80,
+      "total_checks": 81,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "vmess://gov.uk:443": {
       "first_seen_at": "2026-09-05T06:42:24.872148+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134804+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081905+00:00",
       "consecutive_passes": 0,
-      "total_checks": 89,
+      "total_checks": 90,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -53,14 +53,6 @@
     "vless://tgfree.rush-server.com:443": {
       "first_seen_at": "2026-09-05T06:42:24.872337+00:00",
       "last_seen_at": "2026-12-01T15:42:46.135361+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 25,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://dey.lnmarketplace.net:443": {
-      "first_seen_at": "2026-09-05T06:42:24.872416+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410761+00:00",
       "consecutive_passes": 0,
       "total_checks": 25,
       "total_passes": 0,
@@ -128,9 +120,9 @@
     },
     "hysteria2://179.61.132.96:8443": {
       "first_seen_at": "2026-09-08T04:16:30.395635+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134941+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082096+00:00",
       "consecutive_passes": 0,
-      "total_checks": 71,
+      "total_checks": 72,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -145,43 +137,43 @@
     },
     "hysteria2://5.175.249.174:35000": {
       "first_seen_at": "2026-09-08T04:16:30.395837+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134997+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082088+00:00",
       "consecutive_passes": 0,
-      "total_checks": 62,
+      "total_checks": 63,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "shadowsocks://193.29.139.212:8080": {
       "first_seen_at": "2026-09-09T04:22:20.003172+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135669+00:00",
-      "consecutive_passes": 17,
-      "total_checks": 23,
-      "total_passes": 22,
-      "avg_latency_ms": 546.9,
-      "last_pass_at": "2026-12-01T15:42:46.135669+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082601+00:00",
+      "consecutive_passes": 18,
+      "total_checks": 24,
+      "total_passes": 23,
+      "avg_latency_ms": 732.2,
+      "last_pass_at": "2026-12-02T21:16:34.082601+00:00"
     },
     "vmess://129.146.77.248:39495": {
       "first_seen_at": "2026-09-10T04:19:49.531897+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135047+00:00",
-      "consecutive_passes": 21,
-      "total_checks": 21,
-      "total_passes": 21,
-      "avg_latency_ms": 233.8,
-      "last_pass_at": "2026-12-01T15:42:46.135047+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082040+00:00",
+      "consecutive_passes": 22,
+      "total_checks": 22,
+      "total_passes": 22,
+      "avg_latency_ms": 296.1,
+      "last_pass_at": "2026-12-02T21:16:34.082040+00:00"
     },
     "vmess://38.110.1.246:18000": {
       "first_seen_at": "2026-09-10T04:19:49.531940+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134992+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082539+00:00",
       "consecutive_passes": 0,
-      "total_checks": 33,
+      "total_checks": 34,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "vmess://169.197.142.22:18000": {
       "first_seen_at": "2026-09-10T04:19:49.531979+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135472+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082554+00:00",
       "consecutive_passes": 0,
-      "total_checks": 19,
+      "total_checks": 20,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -196,17 +188,17 @@
     },
     "hysteria2://31.76.80.69:443": {
       "first_seen_at": "2026-09-10T04:19:49.532405+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135024+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081847+00:00",
       "consecutive_passes": 0,
-      "total_checks": 76,
+      "total_checks": 77,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "vless://188.114.98.0:443": {
       "first_seen_at": "2026-09-10T04:19:49.532509+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135198+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082293+00:00",
       "consecutive_passes": 0,
-      "total_checks": 41,
+      "total_checks": 42,
       "total_passes": 3,
       "avg_latency_ms": 272.2,
       "last_pass_at": "2026-11-29T06:59:54.687212+00:00"
@@ -239,27 +231,27 @@
     },
     "vless://159.89.87.21:28190": {
       "first_seen_at": "2026-09-19T04:20:28.682726+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924531+00:00",
-      "consecutive_passes": 20,
-      "total_checks": 20,
-      "total_passes": 20,
-      "avg_latency_ms": 325.4,
-      "last_pass_at": "2026-11-30T07:48:11.924531+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.081828+00:00",
+      "consecutive_passes": 21,
+      "total_checks": 21,
+      "total_passes": 21,
+      "avg_latency_ms": 408.7,
+      "last_pass_at": "2026-12-02T21:16:34.081828+00:00"
     },
     "shadowsocks://51.222.136.236:8882": {
       "first_seen_at": "2026-09-21T04:37:19.933619+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135720+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 29,
-      "total_passes": 20,
-      "avg_latency_ms": 324.6,
-      "last_pass_at": "2026-12-01T15:42:46.135720+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082776+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 30,
+      "total_passes": 21,
+      "avg_latency_ms": 298.8,
+      "last_pass_at": "2026-12-02T21:16:34.082776+00:00"
     },
     "shadowsocks://102.133.165.160:16233": {
       "first_seen_at": "2026-09-23T04:29:48.160917+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135778+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082764+00:00",
       "consecutive_passes": 0,
-      "total_checks": 28,
+      "total_checks": 29,
       "total_passes": 21,
       "avg_latency_ms": 874.2,
       "last_pass_at": "2026-11-28T07:28:14.440231+00:00"
@@ -345,9 +337,9 @@
     },
     "shadowsocks://51.222.155.113:5601": {
       "first_seen_at": "2026-09-28T05:04:05.875045+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924989+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082739+00:00",
       "consecutive_passes": 0,
-      "total_checks": 27,
+      "total_checks": 28,
       "total_passes": 6,
       "avg_latency_ms": 293.9,
       "last_pass_at": "2026-11-18T07:01:09.411031+00:00"
@@ -466,9 +458,9 @@
     },
     "vless://node-uk.connectsuite.org:8443": {
       "first_seen_at": "2026-10-08T05:45:32.118592+00:00",
-      "last_seen_at": "2026-11-28T07:28:14.439872+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082629+00:00",
       "consecutive_passes": 0,
-      "total_checks": 20,
+      "total_checks": 21,
       "total_passes": 5,
       "avg_latency_ms": 641.4,
       "last_pass_at": "2026-11-05T06:19:48.788253+00:00"
@@ -492,9 +484,9 @@
     },
     "vmess://67.220.95.3:18000": {
       "first_seen_at": "2026-10-09T05:49:56.080216+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135478+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081900+00:00",
       "consecutive_passes": 0,
-      "total_checks": 29,
+      "total_checks": 30,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -525,9 +517,9 @@
     },
     "vless://146.75.59.186:443": {
       "first_seen_at": "2026-10-10T05:32:30.516109+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687327+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082276+00:00",
       "consecutive_passes": 0,
-      "total_checks": 41,
+      "total_checks": 42,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -584,9 +576,9 @@
     },
     "vless://13.140.56.100:14430": {
       "first_seen_at": "2026-10-15T04:18:50.311390+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687386+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082229+00:00",
       "consecutive_passes": 0,
-      "total_checks": 22,
+      "total_checks": 23,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -609,26 +601,26 @@
     },
     "shadowsocks://185.164.175.81:19999": {
       "first_seen_at": "2026-10-15T04:18:50.311747+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135578+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 27,
-      "total_passes": 25,
-      "avg_latency_ms": 515.6,
-      "last_pass_at": "2026-11-29T06:59:54.687653+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082589+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 28,
+      "total_passes": 26,
+      "avg_latency_ms": 523.4,
+      "last_pass_at": "2026-12-02T21:16:34.082589+00:00"
     },
     "vless://wwww.qarvian.ir:443": {
       "first_seen_at": "2026-10-16T04:14:16.253887+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924596+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082446+00:00",
       "consecutive_passes": 0,
-      "total_checks": 34,
+      "total_checks": 35,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "vless://edge.bookmai.com:443": {
       "first_seen_at": "2026-10-18T04:12:00.911653+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135401+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082102+00:00",
       "consecutive_passes": 0,
-      "total_checks": 19,
+      "total_checks": 20,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -640,49 +632,40 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "shadowsocks://154.36.158.197:8388": {
-      "first_seen_at": "2026-10-18T04:12:00.912158+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.411020+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 20,
-      "total_passes": 1,
-      "avg_latency_ms": 722.6,
-      "last_pass_at": "2026-10-22T04:23:07.920195+00:00"
-    },
     "vmess://67.220.85.46:18000": {
       "first_seen_at": "2026-10-19T04:21:14.509703+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924224+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082157+00:00",
       "consecutive_passes": 0,
-      "total_checks": 15,
+      "total_checks": 16,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "hysteria2://179.61.138.145:36264": {
       "first_seen_at": "2026-10-21T04:24:17.727865+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134982+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081929+00:00",
       "consecutive_passes": 0,
-      "total_checks": 40,
+      "total_checks": 41,
       "total_passes": 3,
       "avg_latency_ms": 643.4,
       "last_pass_at": "2026-11-18T07:01:09.410567+00:00"
     },
     "shadowsocks://202.50.253.36:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728273+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135570+00:00",
-      "consecutive_passes": 19,
-      "total_checks": 35,
-      "total_passes": 31,
-      "avg_latency_ms": 518.3,
-      "last_pass_at": "2026-12-01T15:42:46.135570+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082749+00:00",
+      "consecutive_passes": 20,
+      "total_checks": 36,
+      "total_passes": 32,
+      "avg_latency_ms": 528.6,
+      "last_pass_at": "2026-12-02T21:16:34.082749+00:00"
     },
     "shadowsocks://202.50.253.54:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728288+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135738+00:00",
-      "consecutive_passes": 21,
-      "total_checks": 37,
-      "total_passes": 33,
-      "avg_latency_ms": 508.7,
-      "last_pass_at": "2026-12-01T15:42:46.135738+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082684+00:00",
+      "consecutive_passes": 22,
+      "total_checks": 38,
+      "total_passes": 34,
+      "avg_latency_ms": 544.2,
+      "last_pass_at": "2026-12-02T21:16:34.082684+00:00"
     },
     "shadowsocks://185.215.132.18:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728303+00:00",
@@ -695,21 +678,21 @@
     },
     "shadowsocks://202.50.253.45:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728643+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135518+00:00",
-      "consecutive_passes": 16,
-      "total_checks": 36,
-      "total_passes": 30,
-      "avg_latency_ms": 519.5,
-      "last_pass_at": "2026-12-01T15:42:46.135518+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082710+00:00",
+      "consecutive_passes": 17,
+      "total_checks": 37,
+      "total_passes": 31,
+      "avg_latency_ms": 533.3,
+      "last_pass_at": "2026-12-02T21:16:34.082710+00:00"
     },
     "shadowsocks://202.50.253.27:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728757+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135623+00:00",
-      "consecutive_passes": 20,
-      "total_checks": 36,
-      "total_passes": 32,
-      "avg_latency_ms": 516.4,
-      "last_pass_at": "2026-12-01T15:42:46.135623+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082688+00:00",
+      "consecutive_passes": 21,
+      "total_checks": 37,
+      "total_passes": 33,
+      "avg_latency_ms": 537.5,
+      "last_pass_at": "2026-12-02T21:16:34.082688+00:00"
     },
     "shadowsocks://185.176.204.18:19999": {
       "first_seen_at": "2026-10-21T04:24:17.728761+00:00",
@@ -731,30 +714,30 @@
     },
     "shadowsocks://202.50.253.81:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919581+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135614+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 33,
-      "total_passes": 31,
-      "avg_latency_ms": 507.6,
-      "last_pass_at": "2026-12-01T15:42:46.135614+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082736+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 34,
+      "total_passes": 32,
+      "avg_latency_ms": 524.6,
+      "last_pass_at": "2026-12-02T21:16:34.082736+00:00"
     },
     "shadowsocks://202.50.253.18:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919614+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135757+00:00",
-      "consecutive_passes": 21,
-      "total_checks": 34,
-      "total_passes": 31,
-      "avg_latency_ms": 519.7,
-      "last_pass_at": "2026-12-01T15:42:46.135757+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082691+00:00",
+      "consecutive_passes": 22,
+      "total_checks": 35,
+      "total_passes": 32,
+      "avg_latency_ms": 536.9,
+      "last_pass_at": "2026-12-02T21:16:34.082691+00:00"
     },
     "shadowsocks://202.50.253.72:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919636+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135745+00:00",
-      "consecutive_passes": 20,
-      "total_checks": 34,
-      "total_passes": 28,
-      "avg_latency_ms": 509.8,
-      "last_pass_at": "2026-12-01T15:42:46.135745+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082721+00:00",
+      "consecutive_passes": 21,
+      "total_checks": 35,
+      "total_passes": 29,
+      "avg_latency_ms": 520.9,
+      "last_pass_at": "2026-12-02T21:16:34.082721+00:00"
     },
     "shadowsocks://185.176.206.9:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919643+00:00",
@@ -776,12 +759,12 @@
     },
     "shadowsocks://202.50.253.99:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919693+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135734+00:00",
-      "consecutive_passes": 19,
-      "total_checks": 33,
-      "total_passes": 32,
-      "avg_latency_ms": 515.2,
-      "last_pass_at": "2026-12-01T15:42:46.135734+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082752+00:00",
+      "consecutive_passes": 20,
+      "total_checks": 34,
+      "total_passes": 33,
+      "avg_latency_ms": 523.6,
+      "last_pass_at": "2026-12-02T21:16:34.082752+00:00"
     },
     "vless://15.204.97.216:23576": {
       "first_seen_at": "2026-10-22T04:23:07.919719+00:00",
@@ -794,21 +777,21 @@
     },
     "shadowsocks://202.50.253.63:19999": {
       "first_seen_at": "2026-10-22T04:23:07.919848+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135773+00:00",
-      "consecutive_passes": 24,
-      "total_checks": 31,
-      "total_passes": 30,
-      "avg_latency_ms": 520.1,
-      "last_pass_at": "2026-12-01T15:42:46.135773+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082707+00:00",
+      "consecutive_passes": 25,
+      "total_checks": 32,
+      "total_passes": 31,
+      "avg_latency_ms": 537.7,
+      "last_pass_at": "2026-12-02T21:16:34.082707+00:00"
     },
     "vless://51.158.206.34:23576": {
       "first_seen_at": "2026-10-22T04:23:07.920002+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135242+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 8,
-      "total_passes": 6,
-      "avg_latency_ms": 593.3,
-      "last_pass_at": "2026-12-01T15:42:46.135242+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082311+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 9,
+      "total_passes": 7,
+      "avg_latency_ms": 599.5,
+      "last_pass_at": "2026-12-02T21:16:34.082311+00:00"
     },
     "hysteria2://179.61.138.145:443": {
       "first_seen_at": "2026-10-23T04:27:47.673911+00:00",
@@ -826,30 +809,14 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vmess://47.242.81.94:52080": {
-      "first_seen_at": "2026-10-24T04:18:11.366061+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.411018+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 7,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "shadowsocks://130.49.189.158:43558": {
       "first_seen_at": "2026-10-24T04:18:11.366132+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135675+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082724+00:00",
       "consecutive_passes": 0,
-      "total_checks": 18,
+      "total_checks": 19,
       "total_passes": 3,
       "avg_latency_ms": 595.8,
       "last_pass_at": "2026-11-29T06:59:54.687700+00:00"
-    },
-    "vless://60.248.219.78:443": {
-      "first_seen_at": "2026-10-25T04:21:34.409765+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410799+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 6,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://84.235.244.108:22573": {
       "first_seen_at": "2026-10-25T04:21:34.409790+00:00",
@@ -870,9 +837,9 @@
     },
     "vmess://www.darkroom.lol:8080": {
       "first_seen_at": "2026-10-26T04:25:06.657782+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134747+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081841+00:00",
       "consecutive_passes": 0,
-      "total_checks": 37,
+      "total_checks": 38,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -1075,9 +1042,9 @@
     },
     "vless://152.69.226.63:25555": {
       "first_seen_at": "2026-10-29T05:28:57.591213+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924535+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082381+00:00",
       "consecutive_passes": 0,
-      "total_checks": 14,
+      "total_checks": 15,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -1263,15 +1230,6 @@
       "avg_latency_ms": 422.2,
       "last_pass_at": "2026-11-21T06:49:59.846592+00:00"
     },
-    "vless://hw14.roghanmo.com:465": {
-      "first_seen_at": "2026-11-01T05:43:13.256809+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410789+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 681.1,
-      "last_pass_at": "2026-11-05T06:19:48.788011+00:00"
-    },
     "trojan://216.106.186.66:443": {
       "first_seen_at": "2026-11-01T05:43:13.256929+00:00",
       "last_seen_at": "2026-11-27T07:58:16.326216+00:00",
@@ -1418,23 +1376,6 @@
       "avg_latency_ms": 182.0,
       "last_pass_at": "2026-11-06T06:14:23.972676+00:00"
     },
-    "hysteria2://202.146.222.174:443": {
-      "first_seen_at": "2026-11-04T05:56:17.710928+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410492+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "shadowsocks://dns27.m3hrzd.ir:8044": {
-      "first_seen_at": "2026-11-04T05:56:17.711024+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410967+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 1,
-      "avg_latency_ms": 651.5,
-      "last_pass_at": "2026-11-04T05:56:17.711024+00:00"
-    },
     "vless://95.129.234.113:8443": {
       "first_seen_at": "2026-11-04T05:56:17.711058+00:00",
       "last_seen_at": "2026-11-30T07:48:11.924221+00:00",
@@ -1445,9 +1386,9 @@
     },
     "vless://51.158.206.93:23576": {
       "first_seen_at": "2026-11-04T05:56:17.711277+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135149+00:00",
-      "consecutive_passes": 7,
-      "total_checks": 7,
+      "last_seen_at": "2026-12-02T21:16:34.082139+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 8,
       "total_passes": 7,
       "avg_latency_ms": 614.5,
       "last_pass_at": "2026-12-01T15:42:46.135149+00:00"
@@ -1470,20 +1411,11 @@
       "avg_latency_ms": 301.6,
       "last_pass_at": "2026-11-20T06:54:46.967531+00:00"
     },
-    "trojan://169.197.140.245:443": {
-      "first_seen_at": "2026-11-04T05:56:17.711407+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410912+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 370.1,
-      "last_pass_at": "2026-11-10T06:58:53.926741+00:00"
-    },
     "vmess://172.111.38.246:1270": {
       "first_seen_at": "2026-11-04T05:56:17.711449+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924238+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081924+00:00",
       "consecutive_passes": 0,
-      "total_checks": 5,
+      "total_checks": 6,
       "total_passes": 1,
       "avg_latency_ms": 327.6,
       "last_pass_at": "2026-11-04T05:56:17.711449+00:00"
@@ -1499,12 +1431,12 @@
     },
     "hysteria2://152.32.254.68:5010": {
       "first_seen_at": "2026-11-05T06:19:48.787803+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134853+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 20,
-      "total_passes": 5,
-      "avg_latency_ms": 873.9,
-      "last_pass_at": "2026-11-27T07:58:16.325888+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082048+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 21,
+      "total_passes": 6,
+      "avg_latency_ms": 872.1,
+      "last_pass_at": "2026-12-02T21:16:34.082048+00:00"
     },
     "hysteria2://ir.config7x.site:26503": {
       "first_seen_at": "2026-11-05T06:19:48.787869+00:00",
@@ -1522,14 +1454,6 @@
       "total_passes": 11,
       "avg_latency_ms": 412.7,
       "last_pass_at": "2026-11-23T07:12:44.157141+00:00"
-    },
-    "vless://201.34.142.108:443": {
-      "first_seen_at": "2026-11-05T06:19:48.787975+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410598+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://178.172.227.124:10443": {
       "first_seen_at": "2026-11-05T06:19:48.787982+00:00",
@@ -1556,15 +1480,6 @@
       "total_passes": 1,
       "avg_latency_ms": 787.8,
       "last_pass_at": "2026-11-27T07:58:16.326403+00:00"
-    },
-    "trojan://66.163.112.142:443": {
-      "first_seen_at": "2026-11-05T06:19:48.788187+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410907+00:00",
-      "consecutive_passes": 4,
-      "total_checks": 4,
-      "total_passes": 4,
-      "avg_latency_ms": 270.8,
-      "last_pass_at": "2026-11-18T07:01:09.410907+00:00"
     },
     "trojan://170.101.101.211:443": {
       "first_seen_at": "2026-11-05T06:19:48.788200+00:00",
@@ -1603,20 +1518,20 @@
     },
     "vmess://172.67.190.164:443": {
       "first_seen_at": "2026-11-05T06:19:48.788386+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135521+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082655+00:00",
       "consecutive_passes": 0,
-      "total_checks": 13,
+      "total_checks": 14,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "shadowsocks://151.241.19.29:19999": {
       "first_seen_at": "2026-11-05T06:19:48.788415+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135698+00:00",
-      "consecutive_passes": 18,
-      "total_checks": 18,
-      "total_passes": 18,
-      "avg_latency_ms": 428.9,
-      "last_pass_at": "2026-12-01T15:42:46.135698+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082755+00:00",
+      "consecutive_passes": 19,
+      "total_checks": 19,
+      "total_passes": 19,
+      "avg_latency_ms": 438.1,
+      "last_pass_at": "2026-12-02T21:16:34.082755+00:00"
     },
     "shadowsocks://54.36.174.134:443": {
       "first_seen_at": "2026-11-05T06:19:48.788438+00:00",
@@ -1637,9 +1552,9 @@
     },
     "vless://138.124.86.230:48115": {
       "first_seen_at": "2026-11-06T06:14:23.972123+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687508+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082290+00:00",
       "consecutive_passes": 0,
-      "total_checks": 14,
+      "total_checks": 15,
       "total_passes": 1,
       "avg_latency_ms": 658.0,
       "last_pass_at": "2026-11-06T06:14:23.972123+00:00"
@@ -1654,9 +1569,9 @@
     },
     "vless://ov-france1.09vpn.com:80": {
       "first_seen_at": "2026-11-06T06:14:23.972586+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134950+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082487+00:00",
       "consecutive_passes": 0,
-      "total_checks": 10,
+      "total_checks": 11,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -1695,12 +1610,12 @@
     },
     "shadowsocks://152.53.1.57:8388": {
       "first_seen_at": "2026-11-06T06:14:23.972909+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135703+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 19,
-      "total_passes": 17,
-      "avg_latency_ms": 560.4,
-      "last_pass_at": "2026-12-01T15:42:46.135703+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082732+00:00",
+      "consecutive_passes": 3,
+      "total_checks": 20,
+      "total_passes": 18,
+      "avg_latency_ms": 550.7,
+      "last_pass_at": "2026-12-02T21:16:34.082732+00:00"
     },
     "vmess://46.105.222.155:1270": {
       "first_seen_at": "2026-11-07T05:41:42.998762+00:00",
@@ -1743,15 +1658,6 @@
       "total_passes": 5,
       "avg_latency_ms": 317.1,
       "last_pass_at": "2026-11-19T07:01:52.329959+00:00"
-    },
-    "shadowsocks://5.188.181.201:9037": {
-      "first_seen_at": "2026-11-07T05:41:42.998975+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410583+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 2,
-      "total_passes": 2,
-      "avg_latency_ms": 419.7,
-      "last_pass_at": "2026-11-18T07:01:09.410583+00:00"
     },
     "vless://3.39.4.109:18967": {
       "first_seen_at": "2026-11-07T05:41:42.999023+00:00",
@@ -1851,9 +1757,9 @@
     },
     "shadowsocks://198.244.202.215:19999": {
       "first_seen_at": "2026-11-07T05:41:42.999521+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924939+00:00",
-      "consecutive_passes": 11,
-      "total_checks": 15,
+      "last_seen_at": "2026-12-02T21:16:34.082682+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 16,
       "total_passes": 14,
       "avg_latency_ms": 397.1,
       "last_pass_at": "2026-11-30T07:48:11.924939+00:00"
@@ -1869,9 +1775,9 @@
     },
     "shadowsocks://198.244.201.129:19999": {
       "first_seen_at": "2026-11-07T05:41:42.999546+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924986+00:00",
-      "consecutive_passes": 13,
-      "total_checks": 20,
+      "last_seen_at": "2026-12-02T21:16:34.082173+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 21,
       "total_passes": 16,
       "avg_latency_ms": 416.5,
       "last_pass_at": "2026-11-30T07:48:11.924986+00:00"
@@ -1932,12 +1838,12 @@
     },
     "shadowsocks://38.114.120.221:19999": {
       "first_seen_at": "2026-11-07T05:41:42.999596+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135731+00:00",
-      "consecutive_passes": 11,
-      "total_checks": 11,
-      "total_passes": 11,
-      "avg_latency_ms": 433.1,
-      "last_pass_at": "2026-12-01T15:42:46.135731+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082714+00:00",
+      "consecutive_passes": 12,
+      "total_checks": 12,
+      "total_passes": 12,
+      "avg_latency_ms": 451.3,
+      "last_pass_at": "2026-12-02T21:16:34.082714+00:00"
     },
     "hysteria2://fi1.obxodvpn.us:443": {
       "first_seen_at": "2026-11-08T05:44:29.149878+00:00",
@@ -1958,9 +1864,9 @@
     },
     "vless://multipanel-production-f5dd.up.railway.app:443": {
       "first_seen_at": "2026-11-08T05:44:29.149903+00:00",
-      "last_seen_at": "2026-11-27T07:58:16.326181+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082485+00:00",
       "consecutive_passes": 0,
-      "total_checks": 5,
+      "total_checks": 6,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -1991,14 +1897,6 @@
       "avg_latency_ms": 599.7,
       "last_pass_at": "2026-11-30T07:48:11.924584+00:00"
     },
-    "vless://5.83.129.236:443": {
-      "first_seen_at": "2026-11-08T05:44:29.150212+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410660+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "trojan://66.163.112.31:443": {
       "first_seen_at": "2026-11-08T05:44:29.150290+00:00",
       "last_seen_at": "2026-11-20T06:54:46.967468+00:00",
@@ -2024,14 +1922,6 @@
       "total_passes": 5,
       "avg_latency_ms": 603.2,
       "last_pass_at": "2026-11-23T07:12:44.156780+00:00"
-    },
-    "vless://swo2.nexfile.net:4443": {
-      "first_seen_at": "2026-11-08T05:44:29.150393+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410837+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "trojan://66.163.127.215:443": {
       "first_seen_at": "2026-11-08T05:44:29.150420+00:00",
@@ -2061,21 +1951,21 @@
     },
     "shadowsocks://149.88.106.74:19999": {
       "first_seen_at": "2026-11-08T05:44:29.150561+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924960+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 12,
-      "total_passes": 9,
-      "avg_latency_ms": 579.5,
-      "last_pass_at": "2026-11-30T07:48:11.924960+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082769+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 13,
+      "total_passes": 10,
+      "avg_latency_ms": 536.4,
+      "last_pass_at": "2026-12-02T21:16:34.082769+00:00"
     },
     "shadowsocks://149.22.87.240:443": {
       "first_seen_at": "2026-11-08T05:44:29.150571+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.925020+00:00",
-      "consecutive_passes": 7,
-      "total_checks": 13,
-      "total_passes": 9,
-      "avg_latency_ms": 347.4,
-      "last_pass_at": "2026-11-30T07:48:11.925020+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082632+00:00",
+      "consecutive_passes": 8,
+      "total_checks": 14,
+      "total_passes": 10,
+      "avg_latency_ms": 328.7,
+      "last_pass_at": "2026-12-02T21:16:34.082632+00:00"
     },
     "shadowsocks://149.88.107.74:19999": {
       "first_seen_at": "2026-11-08T05:44:29.150575+00:00",
@@ -2085,15 +1975,6 @@
       "total_passes": 10,
       "avg_latency_ms": 563.9,
       "last_pass_at": "2026-11-29T06:59:54.687687+00:00"
-    },
-    "shadowsocks://82.152.132.211:8044": {
-      "first_seen_at": "2026-11-08T05:44:29.150583+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410982+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 1,
-      "avg_latency_ms": 685.1,
-      "last_pass_at": "2026-11-08T05:44:29.150583+00:00"
     },
     "shadowsocks://77.221.132.206:24759": {
       "first_seen_at": "2026-11-08T05:44:29.150611+00:00",
@@ -2106,9 +1987,9 @@
     },
     "shadowsocks://23.166.88.127:19999": {
       "first_seen_at": "2026-11-08T05:44:29.150631+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924793+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082704+00:00",
       "consecutive_passes": 0,
-      "total_checks": 15,
+      "total_checks": 16,
       "total_passes": 14,
       "avg_latency_ms": 491.5,
       "last_pass_at": "2026-11-29T06:59:54.687658+00:00"
@@ -2124,12 +2005,12 @@
     },
     "shadowsocks://149.22.87.241:443": {
       "first_seen_at": "2026-11-08T05:44:29.150642+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687775+00:00",
-      "consecutive_passes": 4,
-      "total_checks": 7,
-      "total_passes": 5,
-      "avg_latency_ms": 371.5,
-      "last_pass_at": "2026-11-29T06:59:54.687775+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082695+00:00",
+      "consecutive_passes": 5,
+      "total_checks": 8,
+      "total_passes": 6,
+      "avg_latency_ms": 361.2,
+      "last_pass_at": "2026-12-02T21:16:34.082695+00:00"
     },
     "vless://104.16.214.14:80": {
       "first_seen_at": "2026-11-09T05:54:38.443112+00:00",
@@ -2146,15 +2027,6 @@
       "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "vless://s1.berluno.ir:1155": {
-      "first_seen_at": "2026-11-09T05:54:38.443236+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410806+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 793.6,
-      "last_pass_at": "2026-11-09T05:54:38.443236+00:00"
     },
     "hysteria2://109.70.74.213:2098": {
       "first_seen_at": "2026-11-09T05:54:38.443243+00:00",
@@ -2188,23 +2060,6 @@
       "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "vless://sundaylanzgem.site:443": {
-      "first_seen_at": "2026-11-09T05:54:38.443485+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410833+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 4,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "trojan://104.25.95.49:443": {
-      "first_seen_at": "2026-11-09T05:54:38.443635+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410884+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 254.4,
-      "last_pass_at": "2026-11-09T05:54:38.443635+00:00"
     },
     "vless://196.245.153.156:443": {
       "first_seen_at": "2026-11-09T05:54:38.443638+00:00",
@@ -2354,27 +2209,27 @@
     },
     "trojan://66.163.127.154:443": {
       "first_seen_at": "2026-11-10T06:58:53.926787+00:00",
-      "last_seen_at": "2026-11-22T06:22:02.386218+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 2,
+      "last_seen_at": "2026-12-02T21:16:34.082518+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 3,
       "total_passes": 1,
       "avg_latency_ms": 393.0,
       "last_pass_at": "2026-11-22T06:22:02.386218+00:00"
     },
     "shadowsocks://23.230.52.119:42878": {
       "first_seen_at": "2026-11-10T06:58:53.926848+00:00",
-      "last_seen_at": "2026-11-27T07:58:16.326481+00:00",
-      "consecutive_passes": 6,
-      "total_checks": 7,
-      "total_passes": 6,
-      "avg_latency_ms": 408.3,
-      "last_pass_at": "2026-11-27T07:58:16.326481+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082786+00:00",
+      "consecutive_passes": 7,
+      "total_checks": 8,
+      "total_passes": 7,
+      "avg_latency_ms": 435.4,
+      "last_pass_at": "2026-12-02T21:16:34.082786+00:00"
     },
     "shadowsocks://172.99.189.142:19999": {
       "first_seen_at": "2026-11-10T06:58:53.926956+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135605+00:00",
-      "consecutive_passes": 8,
-      "total_checks": 14,
+      "last_seen_at": "2026-12-02T21:16:34.082702+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 15,
       "total_passes": 13,
       "avg_latency_ms": 491.9,
       "last_pass_at": "2026-12-01T15:42:46.135605+00:00"
@@ -2414,14 +2269,6 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://159.195.207.238:49313": {
-      "first_seen_at": "2026-11-11T05:51:09.793043+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410813+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 4,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://multipanel-production-9f1b.up.railway.app:443": {
       "first_seen_at": "2026-11-11T05:51:09.793141+00:00",
       "last_seen_at": "2026-11-29T06:59:54.687346+00:00",
@@ -2432,9 +2279,9 @@
     },
     "vmess://84.17.41.2:18000": {
       "first_seen_at": "2026-11-11T05:51:09.793219+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135466+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082223+00:00",
       "consecutive_passes": 0,
-      "total_checks": 10,
+      "total_checks": 11,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2490,9 +2337,9 @@
     },
     "vless://api.ferrin.uk:443": {
       "first_seen_at": "2026-11-11T05:51:09.793535+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924704+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081894+00:00",
       "consecutive_passes": 0,
-      "total_checks": 5,
+      "total_checks": 6,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2538,14 +2385,6 @@
       "avg_latency_ms": 155.5,
       "last_pass_at": "2026-11-15T06:02:17.393988+00:00"
     },
-    "vless://saas.sin.fan:443": {
-      "first_seen_at": "2026-11-11T05:51:09.793586+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410796+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "trojan://167.82.76.27:443": {
       "first_seen_at": "2026-11-11T05:51:09.793589+00:00",
       "last_seen_at": "2026-11-22T06:22:02.386270+00:00",
@@ -2573,9 +2412,9 @@
     },
     "vmess://172.64.145.93:443": {
       "first_seen_at": "2026-11-11T05:51:09.793768+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135515+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082679+00:00",
       "consecutive_passes": 0,
-      "total_checks": 13,
+      "total_checks": 14,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2589,12 +2428,12 @@
     },
     "shadowsocks://138.199.55.243:19999": {
       "first_seen_at": "2026-11-11T05:51:09.793829+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.925036+00:00",
-      "consecutive_passes": 8,
-      "total_checks": 8,
-      "total_passes": 8,
-      "avg_latency_ms": 512.3,
-      "last_pass_at": "2026-11-30T07:48:11.925036+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082717+00:00",
+      "consecutive_passes": 9,
+      "total_checks": 9,
+      "total_passes": 9,
+      "avg_latency_ms": 527.9,
+      "last_pass_at": "2026-12-02T21:16:34.082717+00:00"
     },
     "shadowsocks://149.88.107.47:19999": {
       "first_seen_at": "2026-11-11T05:51:09.793832+00:00",
@@ -2625,9 +2464,9 @@
     },
     "vless://lit6.litiran.ir:2053": {
       "first_seen_at": "2026-11-12T06:55:34.896515+00:00",
-      "last_seen_at": "2026-11-23T07:12:44.156587+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082396+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2660,14 +2499,6 @@
       "last_seen_at": "2026-11-28T07:28:14.440069+00:00",
       "consecutive_passes": 0,
       "total_checks": 11,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://104.16.25.21:80": {
-      "first_seen_at": "2026-11-12T06:55:34.896630+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410693+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2721,9 +2552,9 @@
     },
     "vmess://104.18.42.163:443": {
       "first_seen_at": "2026-11-12T06:55:34.897158+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135510+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082667+00:00",
       "consecutive_passes": 0,
-      "total_checks": 12,
+      "total_checks": 13,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2753,15 +2584,6 @@
       "total_passes": 4,
       "avg_latency_ms": 564.2,
       "last_pass_at": "2026-11-22T06:22:02.385954+00:00"
-    },
-    "hysteria2://177.202.66.212:443": {
-      "first_seen_at": "2026-11-13T06:16:58.433188+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410580+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 551.6,
-      "last_pass_at": "2026-11-18T07:01:09.410580+00:00"
     },
     "vless://104.21.8.201:2096": {
       "first_seen_at": "2026-11-13T06:16:58.433223+00:00",
@@ -2799,9 +2621,9 @@
     },
     "vless://172.67.74.177:2083": {
       "first_seen_at": "2026-11-13T06:16:58.433445+00:00",
-      "last_seen_at": "2026-11-25T08:07:58.535519+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082455+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2908,15 +2730,6 @@
       "avg_latency_ms": 526.1,
       "last_pass_at": "2026-11-17T07:39:38.374554+00:00"
     },
-    "hysteria2://88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com:443": {
-      "first_seen_at": "2026-11-14T05:59:24.147672+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410451+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 4,
-      "total_passes": 1,
-      "avg_latency_ms": 989.8,
-      "last_pass_at": "2026-11-18T07:01:09.410451+00:00"
-    },
     "vless://104.24.87.230:80": {
       "first_seen_at": "2026-11-14T05:59:24.147691+00:00",
       "last_seen_at": "2026-11-19T07:01:52.329733+00:00",
@@ -2927,9 +2740,9 @@
     },
     "vless://homestead-walloping.sports-streams.org:443": {
       "first_seen_at": "2026-11-14T05:59:24.147719+00:00",
-      "last_seen_at": "2026-11-27T07:58:16.326193+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082491+00:00",
       "consecutive_passes": 0,
-      "total_checks": 4,
+      "total_checks": 5,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -2999,14 +2812,6 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://render.com:2095": {
-      "first_seen_at": "2026-11-14T05:59:24.148072+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410706+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://ws3.falmero.store:443": {
       "first_seen_at": "2026-11-14T05:59:24.148088+00:00",
       "last_seen_at": "2026-11-20T06:54:46.967428+00:00",
@@ -3022,15 +2827,6 @@
       "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "vless://luminexorizon.ink:443": {
-      "first_seen_at": "2026-11-14T05:59:24.148099+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410744+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 3,
-      "total_passes": 1,
-      "avg_latency_ms": 936.9,
-      "last_pass_at": "2026-11-18T07:01:09.410744+00:00"
     },
     "trojan://66.163.118.203:443": {
       "first_seen_at": "2026-11-14T05:59:24.148157+00:00",
@@ -3068,9 +2864,9 @@
     },
     "vmess://188.114.99.137:443": {
       "first_seen_at": "2026-11-14T05:59:24.148259+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135561+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082661+00:00",
       "consecutive_passes": 0,
-      "total_checks": 11,
+      "total_checks": 12,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -3094,12 +2890,12 @@
     },
     "shadowsocks://79.127.184.104:19999": {
       "first_seen_at": "2026-11-14T05:59:24.148351+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135101+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 9,
-      "total_passes": 8,
-      "avg_latency_ms": 582.2,
-      "last_pass_at": "2026-11-30T07:48:11.924453+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082619+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 10,
+      "total_passes": 9,
+      "avg_latency_ms": 702.1,
+      "last_pass_at": "2026-12-02T21:16:34.082619+00:00"
     },
     "shadowsocks://82.38.31.204:8080": {
       "first_seen_at": "2026-11-14T05:59:24.148387+00:00",
@@ -3134,14 +2930,6 @@
       "total_passes": 7,
       "avg_latency_ms": 747.1,
       "last_pass_at": "2026-11-26T07:57:23.495761+00:00"
-    },
-    "vless://151.101.1.57:80": {
-      "first_seen_at": "2026-11-15T06:02:17.393640+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410678+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "hysteria2://hy2-eee-1.aloranode.top:443": {
       "first_seen_at": "2026-11-15T06:02:17.393693+00:00",
@@ -3186,14 +2974,6 @@
       "total_passes": 1,
       "avg_latency_ms": 788.0,
       "last_pass_at": "2026-11-20T06:54:46.967447+00:00"
-    },
-    "vless://p1real1.greewebservices.ir:1230": {
-      "first_seen_at": "2026-11-15T06:02:17.393817+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410730+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://83.217.201.82:443": {
       "first_seen_at": "2026-11-15T06:02:17.393843+00:00",
@@ -3282,9 +3062,9 @@
     },
     "shadowsocks://57.129.113.16:8388": {
       "first_seen_at": "2026-11-15T06:02:17.394072+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135639+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082729+00:00",
       "consecutive_passes": 0,
-      "total_checks": 7,
+      "total_checks": 8,
       "total_passes": 3,
       "avg_latency_ms": 455.5,
       "last_pass_at": "2026-11-23T07:12:44.156880+00:00"
@@ -3400,9 +3180,9 @@
     },
     "vmess://154.47.19.225:1270": {
       "first_seen_at": "2026-11-16T06:01:56.929887+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135064+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082133+00:00",
       "consecutive_passes": 0,
-      "total_checks": 13,
+      "total_checks": 14,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -3503,22 +3283,6 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://195.133.88.165:2096": {
-      "first_seen_at": "2026-11-16T06:01:56.930161+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410891+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://104.24.196.20:443": {
-      "first_seen_at": "2026-11-16T06:01:56.930197+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410720+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://15.204.97.197:23576": {
       "first_seen_at": "2026-11-16T06:01:56.930257+00:00",
       "last_seen_at": "2026-11-19T07:01:52.329684+00:00",
@@ -3533,14 +3297,6 @@
       "last_seen_at": "2026-11-25T08:07:58.535428+00:00",
       "consecutive_passes": 0,
       "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://ir2.cryptojakiro.com:443": {
-      "first_seen_at": "2026-11-16T06:01:56.930275+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410632+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -3613,12 +3369,12 @@
     },
     "shadowsocks://213.176.92.148:40647": {
       "first_seen_at": "2026-11-16T06:01:56.930548+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135767+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 10,
-      "total_passes": 3,
-      "avg_latency_ms": 515.0,
-      "last_pass_at": "2026-11-23T07:12:44.157072+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082772+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 11,
+      "total_passes": 4,
+      "avg_latency_ms": 709.3,
+      "last_pass_at": "2026-12-02T21:16:34.082772+00:00"
     },
     "vless://45.144.214.102:443": {
       "first_seen_at": "2026-11-17T07:39:38.374299+00:00",
@@ -3637,15 +3393,6 @@
       "avg_latency_ms": 367.4,
       "last_pass_at": "2026-11-17T07:39:38.374305+00:00"
     },
-    "vless://143.246.195.46:443": {
-      "first_seen_at": "2026-11-17T07:39:38.374346+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410820+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 968.1,
-      "last_pass_at": "2026-11-17T07:39:38.374346+00:00"
-    },
     "vless://187.7.206.179:443": {
       "first_seen_at": "2026-11-17T07:39:38.374369+00:00",
       "last_seen_at": "2026-11-30T07:48:11.924362+00:00",
@@ -3657,14 +3404,6 @@
     "vless://104.18.4.138:2096": {
       "first_seen_at": "2026-11-17T07:39:38.374435+00:00",
       "last_seen_at": "2026-11-30T07:48:11.924590+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://zfapi.zalolink.com:54528": {
-      "first_seen_at": "2026-11-17T07:39:38.374438+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410914+00:00",
       "consecutive_passes": 0,
       "total_checks": 2,
       "total_passes": 0,
@@ -3800,22 +3539,14 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://45.76.191.30:443": {
-      "first_seen_at": "2026-11-17T07:39:38.374716+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410605+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://172.233.139.212:443": {
       "first_seen_at": "2026-11-17T07:39:38.374734+00:00",
-      "last_seen_at": "2026-11-28T07:28:14.439606+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 2,
-      "total_passes": 2,
-      "avg_latency_ms": 362.0,
-      "last_pass_at": "2026-11-28T07:28:14.439606+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082260+00:00",
+      "consecutive_passes": 3,
+      "total_checks": 3,
+      "total_passes": 3,
+      "avg_latency_ms": 302.0,
+      "last_pass_at": "2026-12-02T21:16:34.082260+00:00"
     },
     "vless://130.78.30.147:443": {
       "first_seen_at": "2026-11-17T07:39:38.374750+00:00",
@@ -3901,23 +3632,6 @@
       "avg_latency_ms": 874.5,
       "last_pass_at": "2026-11-29T06:59:54.687552+00:00"
     },
-    "vless://172.233.140.139:443": {
-      "first_seen_at": "2026-11-17T07:39:38.374836+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410830+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 242.3,
-      "last_pass_at": "2026-11-18T07:01:09.410830+00:00"
-    },
-    "vless://9.163.235.73:2083": {
-      "first_seen_at": "2026-11-17T07:39:38.374838+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410775+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://139.162.91.224:443": {
       "first_seen_at": "2026-11-17T07:39:38.374862+00:00",
       "last_seen_at": "2026-11-30T07:48:11.924336+00:00",
@@ -3929,12 +3643,12 @@
     },
     "vless://172.233.142.149:443": {
       "first_seen_at": "2026-11-17T07:39:38.374868+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924146+00:00",
-      "consecutive_passes": 5,
-      "total_checks": 9,
-      "total_passes": 6,
-      "avg_latency_ms": 318.7,
-      "last_pass_at": "2026-11-30T07:48:11.924146+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082387+00:00",
+      "consecutive_passes": 6,
+      "total_checks": 10,
+      "total_passes": 7,
+      "avg_latency_ms": 256.4,
+      "last_pass_at": "2026-12-02T21:16:34.082387+00:00"
     },
     "vless://107.191.58.86:443": {
       "first_seen_at": "2026-11-17T07:39:38.374879+00:00",
@@ -3974,9 +3688,9 @@
     },
     "trojan://ipfast.kingmna.com:443": {
       "first_seen_at": "2026-11-17T07:39:38.374905+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924709+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082496+00:00",
       "consecutive_passes": 0,
-      "total_checks": 8,
+      "total_checks": 9,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -3999,21 +3713,21 @@
     },
     "vless://172.235.51.71:443": {
       "first_seen_at": "2026-11-17T07:39:38.374992+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135238+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 4,
-      "total_passes": 3,
-      "avg_latency_ms": 229.8,
-      "last_pass_at": "2026-12-01T15:42:46.135238+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082471+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 5,
+      "total_passes": 4,
+      "avg_latency_ms": 202.8,
+      "last_pass_at": "2026-12-02T21:16:34.082471+00:00"
     },
     "shadowsocks://82.38.31.200:8080": {
       "first_seen_at": "2026-11-17T07:39:38.374994+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135554+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 3,
-      "total_passes": 3,
-      "avg_latency_ms": 399.5,
-      "last_pass_at": "2026-12-01T15:42:46.135554+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082571+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 4,
+      "total_passes": 4,
+      "avg_latency_ms": 459.9,
+      "last_pass_at": "2026-12-02T21:16:34.082571+00:00"
     },
     "vless://139.162.101.74:443": {
       "first_seen_at": "2026-11-17T07:39:38.374997+00:00",
@@ -4035,21 +3749,21 @@
     },
     "vless://172.236.241.130:443": {
       "first_seen_at": "2026-11-17T07:39:38.375015+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135214+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 9,
-      "total_passes": 6,
-      "avg_latency_ms": 168.6,
-      "last_pass_at": "2026-12-01T15:42:46.135214+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082426+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 10,
+      "total_passes": 7,
+      "avg_latency_ms": 192.5,
+      "last_pass_at": "2026-12-02T21:16:34.082426+00:00"
     },
     "vless://172.236.227.60:443": {
       "first_seen_at": "2026-11-17T07:39:38.375029+00:00",
-      "last_seen_at": "2026-11-28T07:28:14.439851+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 8,
-      "total_passes": 5,
-      "avg_latency_ms": 219.9,
-      "last_pass_at": "2026-11-28T07:28:14.439851+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082505+00:00",
+      "consecutive_passes": 3,
+      "total_checks": 9,
+      "total_passes": 6,
+      "avg_latency_ms": 220.8,
+      "last_pass_at": "2026-12-02T21:16:34.082505+00:00"
     },
     "shadowsocks://156.146.38.170:443": {
       "first_seen_at": "2026-11-17T07:39:38.375032+00:00",
@@ -4069,23 +3783,6 @@
       "avg_latency_ms": 377.4,
       "last_pass_at": "2026-11-26T07:57:23.496064+00:00"
     },
-    "vless://172.104.186.205:443": {
-      "first_seen_at": "2026-11-17T07:39:38.375065+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410767+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "shadowsocks://47.245.167.223:443": {
-      "first_seen_at": "2026-11-17T07:39:38.375067+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410962+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 947.3,
-      "last_pass_at": "2026-11-18T07:01:09.410962+00:00"
-    },
     "vless://172.104.86.181:443": {
       "first_seen_at": "2026-11-17T07:39:38.375069+00:00",
       "last_seen_at": "2026-11-23T07:12:44.156477+00:00",
@@ -4094,15 +3791,6 @@
       "total_passes": 3,
       "avg_latency_ms": 748.6,
       "last_pass_at": "2026-11-20T06:54:46.967700+00:00"
-    },
-    "vless://172.233.156.229:443": {
-      "first_seen_at": "2026-11-17T07:39:38.375073+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410772+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 2,
-      "total_passes": 2,
-      "avg_latency_ms": 286.2,
-      "last_pass_at": "2026-11-18T07:01:09.410772+00:00"
     },
     "vless://172.105.197.24:443": {
       "first_seen_at": "2026-11-17T07:39:38.375076+00:00",
@@ -4162,14 +3850,6 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://201.24.114.60:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410496+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410496+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "hysteria2://47.129.241.99:443": {
       "first_seen_at": "2026-11-18T07:01:09.410509+00:00",
       "last_seen_at": "2026-11-23T07:12:44.156050+00:00",
@@ -4177,40 +3857,6 @@
       "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "hysteria2://3.38.149.130:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410521+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410521+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.236.239.126:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410525+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410525+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 297.8,
-      "last_pass_at": "2026-11-18T07:01:09.410525+00:00"
-    },
-    "vless://45.192.12.92:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410529+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410529+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.105.216.21:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410537+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410537+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 735.4,
-      "last_pass_at": "2026-11-18T07:01:09.410537+00:00"
     },
     "hysteria2://54.179.113.70:443": {
       "first_seen_at": "2026-11-18T07:01:09.410549+00:00",
@@ -4229,31 +3875,6 @@
       "avg_latency_ms": 736.7,
       "last_pass_at": "2026-11-21T06:49:59.846802+00:00"
     },
-    "vless://23.155.44.105:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410553+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410553+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.235.53.103:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410562+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410562+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 306.9,
-      "last_pass_at": "2026-11-18T07:01:09.410562+00:00"
-    },
-    "vless://144.31.50.236:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410565+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410565+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "shadowsocks://47.245.173.25:443": {
       "first_seen_at": "2026-11-18T07:01:09.410572+00:00",
       "last_seen_at": "2026-11-23T07:12:44.156583+00:00",
@@ -4263,44 +3884,11 @@
       "avg_latency_ms": 361.7,
       "last_pass_at": "2026-11-23T07:12:44.156583+00:00"
     },
-    "vless://94.183.164.176:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410586+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410586+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 742.6,
-      "last_pass_at": "2026-11-18T07:01:09.410586+00:00"
-    },
-    "vless://5.22.222.157:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410590+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410590+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://37.221.76.116:2090": {
-      "first_seen_at": "2026-11-18T07:01:09.410600+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410600+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://143.246.211.240:443": {
       "first_seen_at": "2026-11-18T07:01:09.410603+00:00",
       "last_seen_at": "2026-11-29T06:59:54.687312+00:00",
       "consecutive_passes": 0,
       "total_checks": 6,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://cdn.tzpro.xyz:80": {
-      "first_seen_at": "2026-11-18T07:01:09.410607+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410607+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -4312,30 +3900,6 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://199.232.129.192:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410614+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410614+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://fin-2.beinprime.ru:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410625+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410625+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://neko5.deeyopi.none5.mobileahmadreza.ir:2099": {
-      "first_seen_at": "2026-11-18T07:01:09.410627+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410627+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://43.170.8.95:443": {
       "first_seen_at": "2026-11-18T07:01:09.410637+00:00",
       "last_seen_at": "2026-11-23T07:12:44.156691+00:00",
@@ -4343,23 +3907,6 @@
       "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "vless://185.71.216.177:2088": {
-      "first_seen_at": "2026-11-18T07:01:09.410639+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410639+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.233.146.140:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410641+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410641+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 226.0,
-      "last_pass_at": "2026-11-18T07:01:09.410641+00:00"
     },
     "vless://172.233.129.65:443": {
       "first_seen_at": "2026-11-18T07:01:09.410646+00:00",
@@ -4379,67 +3926,11 @@
       "avg_latency_ms": 418.5,
       "last_pass_at": "2026-11-22T06:22:02.385898+00:00"
     },
-    "vless://85.90.197.157:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410650+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410650+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://88.216.70.125:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410652+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410652+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://185.121.179.122:443": {
       "first_seen_at": "2026-11-18T07:01:09.410657+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135124+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082264+00:00",
       "consecutive_passes": 0,
-      "total_checks": 7,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://217.60.94.115:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410665+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410665+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://188.114.99.137:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410670+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410670+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://45.13.186.188:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410671+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410671+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://31.77.133.224:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410673+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410673+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://104.17.162.123:8443": {
-      "first_seen_at": "2026-11-18T07:01:09.410675+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410675+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 8,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -4452,15 +3943,6 @@
       "avg_latency_ms": 199.6,
       "last_pass_at": "2026-12-01T15:42:46.135457+00:00"
     },
-    "vless://172.239.67.142:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410681+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410681+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 256.9,
-      "last_pass_at": "2026-11-18T07:01:09.410681+00:00"
-    },
     "vless://88.216.211.36:443": {
       "first_seen_at": "2026-11-18T07:01:09.410684+00:00",
       "last_seen_at": "2026-11-19T07:01:52.329584+00:00",
@@ -4469,48 +3951,6 @@
       "total_passes": 1,
       "avg_latency_ms": 545.0,
       "last_pass_at": "2026-11-18T07:01:09.410684+00:00"
-    },
-    "vless://172.235.40.143:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410686+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410686+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 269.2,
-      "last_pass_at": "2026-11-18T07:01:09.410686+00:00"
-    },
-    "vless://b2n.ir:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410688+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410688+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://45.63.53.81:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410691+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410691+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 224.0,
-      "last_pass_at": "2026-11-18T07:01:09.410691+00:00"
-    },
-    "vless://pl3.fox-lisa.ru:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410698+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410698+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://217.69.174.175:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410704+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410704+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://c-1.mrcloudi.ir:443": {
       "first_seen_at": "2026-11-18T07:01:09.410711+00:00",
@@ -4528,60 +3968,11 @@
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
-    "vless://201.24.55.217:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410718+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410718+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://45.77.8.233:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410723+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410723+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 689.2,
-      "last_pass_at": "2026-11-18T07:01:09.410723+00:00"
-    },
     "vless://104.18.109.147:2052": {
       "first_seen_at": "2026-11-18T07:01:09.410728+00:00",
       "last_seen_at": "2026-11-30T07:48:11.924559+00:00",
       "consecutive_passes": 0,
       "total_checks": 7,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.235.49.52:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410733+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410733+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://bg.spirako.com:8443": {
-      "first_seen_at": "2026-11-18T07:01:09.410735+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410735+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://117.55.235.56:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410737+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410737+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://caudal-reason.freevideochats.org:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410739+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410739+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -4598,30 +3989,6 @@
       "last_seen_at": "2026-11-20T06:54:46.967821+00:00",
       "consecutive_passes": 0,
       "total_checks": 2,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://5.129.196.78:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410760+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410760+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://193.124.58.5:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410763+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410763+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://31.77.147.142:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410765+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410765+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -4642,22 +4009,6 @@
       "avg_latency_ms": 948.5,
       "last_pass_at": "2026-11-26T07:57:23.495853+00:00"
     },
-    "vless://185.91.52.223:444": {
-      "first_seen_at": "2026-11-18T07:01:09.410787+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410787+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://31.57.24.177:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410803+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410803+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://172.235.36.11:443": {
       "first_seen_at": "2026-11-18T07:01:09.410808+00:00",
       "last_seen_at": "2026-11-29T06:59:54.687103+00:00",
@@ -4666,110 +4017,6 @@
       "total_passes": 3,
       "avg_latency_ms": 272.9,
       "last_pass_at": "2026-11-29T06:59:54.687103+00:00"
-    },
-    "vless://31.57.105.41:28941": {
-      "first_seen_at": "2026-11-18T07:01:09.410823+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410823+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://48.103.120.7:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410826+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410826+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://ee27.own-homelab.cloud:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410828+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410828+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://88.216.67.54:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410835+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410835+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://skk.moe:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410842+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410842+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://217.217.227.132:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410848+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410848+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://zfapi.zalolink.com:42120": {
-      "first_seen_at": "2026-11-18T07:01:09.410852+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410852+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://168.144.132.93:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410858+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410858+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://92.255.58.59:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410866+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410866+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://89.106.78.217:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410875+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410875+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "trojan://169.197.140.214:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410877+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410877+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://172.67.131.125:2083": {
-      "first_seen_at": "2026-11-18T07:01:09.410879+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410879+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://45.139.25.72:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410882+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410882+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://app.streamru14.net:443": {
       "first_seen_at": "2026-11-18T07:01:09.410896+00:00",
@@ -4789,14 +4036,6 @@
       "avg_latency_ms": 743.6,
       "last_pass_at": "2026-11-21T06:49:59.846662+00:00"
     },
-    "trojan://66.163.127.44:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410903+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410903+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vless://103.118.211.38:443": {
       "first_seen_at": "2026-11-18T07:01:09.410910+00:00",
       "last_seen_at": "2026-11-19T07:01:52.329690+00:00",
@@ -4814,54 +4053,6 @@
       "avg_latency_ms": 231.8,
       "last_pass_at": "2026-11-22T06:22:02.386244+00:00"
     },
-    "vless://188.164.248.18:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410924+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410924+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vmess://172.111.36.253:1270": {
-      "first_seen_at": "2026-11-18T07:01:09.410926+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410926+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://178.208.64.211:2053": {
-      "first_seen_at": "2026-11-18T07:01:09.410928+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410928+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vmess://vegatu3-production.up.railway.app:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410930+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410930+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://161.118.219.55:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410932+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410932+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://141.98.41.104:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410937+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410937+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
     "vmess://172.67.156.121:443": {
       "first_seen_at": "2026-11-18T07:01:09.410939+00:00",
       "last_seen_at": "2026-12-01T15:42:46.135454+00:00",
@@ -4877,40 +4068,6 @@
       "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
-    },
-    "vmess://vip.mygharehshop.ir:32899": {
-      "first_seen_at": "2026-11-18T07:01:09.410943+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410943+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://141.193.213.10:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410945+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410945+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vless://45.76.106.69:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410950+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410950+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 690.6,
-      "last_pass_at": "2026-11-18T07:01:09.410950+00:00"
-    },
-    "vless://172.235.36.156:443": {
-      "first_seen_at": "2026-11-18T07:01:09.410955+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.410955+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 237.7,
-      "last_pass_at": "2026-11-18T07:01:09.410955+00:00"
     },
     "vless://172.236.233.130:443": {
       "first_seen_at": "2026-11-18T07:01:09.410965+00:00",
@@ -4929,30 +4086,6 @@
       "total_passes": 3,
       "avg_latency_ms": 779.7,
       "last_pass_at": "2026-11-20T06:54:46.967633+00:00"
-    },
-    "trojan://47.242.93.89:12012": {
-      "first_seen_at": "2026-11-18T07:01:09.411007+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.411007+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "vmess://us122207.ssgreen.org:443": {
-      "first_seen_at": "2026-11-18T07:01:09.411016+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.411016+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
-    },
-    "shadowsocks://8.211.57.86:443": {
-      "first_seen_at": "2026-11-18T07:01:09.411086+00:00",
-      "last_seen_at": "2026-11-18T07:01:09.411086+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 1,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
     },
     "vless://cde.vipvirtualnet.eu:8443": {
       "first_seen_at": "2026-11-19T07:01:52.329318+00:00",
@@ -5063,9 +4196,9 @@
     },
     "vmess://38.91.100.16:1270": {
       "first_seen_at": "2026-11-19T07:01:52.329445+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924413+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082021+00:00",
       "consecutive_passes": 0,
-      "total_checks": 6,
+      "total_checks": 7,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -5252,9 +4385,9 @@
     },
     "vless://172.233.129.172:443": {
       "first_seen_at": "2026-11-19T07:01:52.329623+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924096+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082510+00:00",
       "consecutive_passes": 0,
-      "total_checks": 6,
+      "total_checks": 7,
       "total_passes": 3,
       "avg_latency_ms": 359.1,
       "last_pass_at": "2026-11-23T07:12:44.156708+00:00"
@@ -5425,12 +4558,12 @@
     },
     "vless://45.144.112.55:443": {
       "first_seen_at": "2026-11-19T07:01:52.329778+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135229+00:00",
-      "consecutive_passes": 9,
-      "total_checks": 12,
-      "total_passes": 11,
-      "avg_latency_ms": 333.5,
-      "last_pass_at": "2026-12-01T15:42:46.135229+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082121+00:00",
+      "consecutive_passes": 10,
+      "total_checks": 13,
+      "total_passes": 12,
+      "avg_latency_ms": 340.3,
+      "last_pass_at": "2026-12-02T21:16:34.082121+00:00"
     },
     "vless://104.16.10.9:443": {
       "first_seen_at": "2026-11-19T07:01:52.329782+00:00",
@@ -5590,9 +4723,9 @@
     },
     "shadowsocks://57.131.27.21:8388": {
       "first_seen_at": "2026-11-19T07:01:52.330059+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924428+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082226+00:00",
       "consecutive_passes": 0,
-      "total_checks": 10,
+      "total_checks": 11,
       "total_passes": 7,
       "avg_latency_ms": 510.4,
       "last_pass_at": "2026-11-27T07:58:16.325868+00:00"
@@ -5616,9 +4749,9 @@
     },
     "hysteria2://179.254.191.251:4444": {
       "first_seen_at": "2026-11-20T06:54:46.967367+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687243+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081810+00:00",
       "consecutive_passes": 0,
-      "total_checks": 6,
+      "total_checks": 7,
       "total_passes": 3,
       "avg_latency_ms": 790.1,
       "last_pass_at": "2026-11-25T08:07:58.535382+00:00"
@@ -6071,9 +5204,9 @@
     },
     "vless://172.64.154.113:8443": {
       "first_seen_at": "2026-11-20T06:54:46.967924+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134821+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082128+00:00",
       "consecutive_passes": 0,
-      "total_checks": 8,
+      "total_checks": 9,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -6701,9 +5834,9 @@
     },
     "vless://172.67.67.89:443": {
       "first_seen_at": "2026-11-21T06:49:59.846759+00:00",
-      "last_seen_at": "2026-11-21T06:49:59.846759+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082551+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -6742,12 +5875,12 @@
     },
     "shadowsocks://82.38.31.66:8080": {
       "first_seen_at": "2026-11-21T06:49:59.846814+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924847+00:00",
-      "consecutive_passes": 4,
-      "total_checks": 4,
-      "total_passes": 4,
-      "avg_latency_ms": 452.2,
-      "last_pass_at": "2026-11-30T07:48:11.924847+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082644+00:00",
+      "consecutive_passes": 5,
+      "total_checks": 5,
+      "total_passes": 5,
+      "avg_latency_ms": 483.9,
+      "last_pass_at": "2026-12-02T21:16:34.082644+00:00"
     },
     "shadowsocks://47.254.169.3:443": {
       "first_seen_at": "2026-11-21T06:49:59.846821+00:00",
@@ -6794,12 +5927,12 @@
     },
     "shadowsocks://192.99.151.230:8388": {
       "first_seen_at": "2026-11-21T06:49:59.846869+00:00",
-      "last_seen_at": "2026-11-25T08:07:58.535898+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 109.0,
-      "last_pass_at": "2026-11-22T06:22:02.386302+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082146+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 4,
+      "total_passes": 3,
+      "avg_latency_ms": 212.1,
+      "last_pass_at": "2026-12-02T21:16:34.082146+00:00"
     },
     "vmess://179.43.140.24:42831": {
       "first_seen_at": "2026-11-21T06:49:59.846884+00:00",
@@ -6811,9 +5944,9 @@
     },
     "vmess://www.shopify.com:443": {
       "first_seen_at": "2026-11-21T06:49:59.846887+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924790+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082673+00:00",
       "consecutive_passes": 0,
-      "total_checks": 7,
+      "total_checks": 8,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -7042,17 +6175,17 @@
     },
     "vless://188.132.174.14:24": {
       "first_seen_at": "2026-11-22T06:22:02.385922+00:00",
-      "last_seen_at": "2026-11-22T06:22:02.385922+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082060+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "shadowsocks://208.69.78.133:443": {
       "first_seen_at": "2026-11-22T06:22:02.385930+00:00",
-      "last_seen_at": "2026-11-22T06:22:02.385930+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
+      "last_seen_at": "2026-12-02T21:16:34.082239+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 2,
       "total_passes": 1,
       "avg_latency_ms": 350.3,
       "last_pass_at": "2026-11-22T06:22:02.385930+00:00"
@@ -7075,12 +6208,12 @@
     },
     "shadowsocks://136.176.66.193:443": {
       "first_seen_at": "2026-11-22T06:22:02.385940+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135075+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 2,
-      "total_passes": 2,
-      "avg_latency_ms": 385.3,
-      "last_pass_at": "2026-12-01T15:42:46.135075+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082248+00:00",
+      "consecutive_passes": 3,
+      "total_checks": 3,
+      "total_passes": 3,
+      "avg_latency_ms": 553.1,
+      "last_pass_at": "2026-12-02T21:16:34.082248+00:00"
     },
     "vless://189.30.65.203:2083": {
       "first_seen_at": "2026-11-22T06:22:02.385945+00:00",
@@ -7402,9 +6535,9 @@
     },
     "vless://104.17.72.206:443": {
       "first_seen_at": "2026-11-22T06:22:02.386200+00:00",
-      "last_seen_at": "2026-11-22T06:22:02.386200+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082352+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -7494,20 +6627,21 @@
     },
     "shadowsocks://193.29.139.234:8080": {
       "first_seen_at": "2026-11-22T06:22:02.386329+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135565+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 4,
-      "total_passes": 3,
-      "avg_latency_ms": 523.6,
-      "last_pass_at": "2026-12-01T15:42:46.135565+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082638+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 5,
+      "total_passes": 4,
+      "avg_latency_ms": 510.0,
+      "last_pass_at": "2026-12-02T21:16:34.082638+00:00"
     },
     "shadowsocks://47.254.128.109:443": {
       "first_seen_at": "2026-11-22T06:22:02.386340+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135507+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 4,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
+      "last_seen_at": "2026-12-02T21:16:34.082779+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 5,
+      "total_passes": 1,
+      "avg_latency_ms": 663.5,
+      "last_pass_at": "2026-12-02T21:16:34.082779+00:00"
     },
     "shadowsocks://43.160.213.146:8388": {
       "first_seen_at": "2026-11-22T06:22:02.386356+00:00",
@@ -7701,12 +6835,12 @@
     },
     "vless://172.236.231.45:443": {
       "first_seen_at": "2026-11-23T07:12:44.156252+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135303+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 312.2,
-      "last_pass_at": "2026-11-28T07:28:14.439998+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082362+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 4,
+      "total_passes": 3,
+      "avg_latency_ms": 249.4,
+      "last_pass_at": "2026-12-02T21:16:34.082362+00:00"
     },
     "hysteria2://nb5rb.hikigo.com:443": {
       "first_seen_at": "2026-11-23T07:12:44.156273+00:00",
@@ -7836,12 +6970,12 @@
     },
     "shadowsocks://37.19.198.160:443": {
       "first_seen_at": "2026-11-23T07:12:44.156436+00:00",
-      "last_seen_at": "2026-11-26T07:57:23.496060+00:00",
-      "consecutive_passes": 3,
-      "total_checks": 3,
-      "total_passes": 3,
-      "avg_latency_ms": 176.8,
-      "last_pass_at": "2026-11-26T07:57:23.496060+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082559+00:00",
+      "consecutive_passes": 4,
+      "total_checks": 4,
+      "total_passes": 4,
+      "avg_latency_ms": 200.6,
+      "last_pass_at": "2026-12-02T21:16:34.082559+00:00"
     },
     "vless://45.81.33.217:443": {
       "first_seen_at": "2026-11-23T07:12:44.156444+00:00",
@@ -7861,12 +6995,12 @@
     },
     "shadowsocks://178.83.185.156:8080": {
       "first_seen_at": "2026-11-23T07:12:44.156450+00:00",
-      "last_seen_at": "2026-11-23T07:12:44.156450+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 322.2,
-      "last_pass_at": "2026-11-23T07:12:44.156450+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082761+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 418.1,
+      "last_pass_at": "2026-12-02T21:16:34.082761+00:00"
     },
     "shadowsocks://173.244.56.9:443": {
       "first_seen_at": "2026-11-23T07:12:44.156460+00:00",
@@ -8072,12 +7206,12 @@
     },
     "shadowsocks://67.220.73.247:443": {
       "first_seen_at": "2026-11-23T07:12:44.156621+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924786+00:00",
-      "consecutive_passes": 4,
-      "total_checks": 4,
-      "total_passes": 4,
-      "avg_latency_ms": 148.7,
-      "last_pass_at": "2026-11-30T07:48:11.924786+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082595+00:00",
+      "consecutive_passes": 5,
+      "total_checks": 5,
+      "total_passes": 5,
+      "avg_latency_ms": 162.9,
+      "last_pass_at": "2026-12-02T21:16:34.082595+00:00"
     },
     "vless://adambarfi.up.railway.app:443": {
       "first_seen_at": "2026-11-23T07:12:44.156625+00:00",
@@ -8157,9 +7291,9 @@
     },
     "vless://172.64.155.209:8443": {
       "first_seen_at": "2026-11-23T07:12:44.156688+00:00",
-      "last_seen_at": "2026-11-23T07:12:44.156688+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082329+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -9107,9 +8241,9 @@
     },
     "vless://188.114.99.0:443": {
       "first_seen_at": "2026-11-24T09:36:39.943945+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687388+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082282+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -9342,12 +8476,12 @@
     },
     "shadowsocks://47.245.170.82:443": {
       "first_seen_at": "2026-11-24T09:36:39.944137+00:00",
-      "last_seen_at": "2026-11-25T08:07:58.535908+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 625.7,
-      "last_pass_at": "2026-11-25T08:07:58.535908+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082607+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 3,
+      "total_passes": 2,
+      "avg_latency_ms": 623.5,
+      "last_pass_at": "2026-12-02T21:16:34.082607+00:00"
     },
     "shadowsocks://149.22.95.183:443": {
       "first_seen_at": "2026-11-24T09:36:39.944143+00:00",
@@ -9452,9 +8586,9 @@
     },
     "hysteria2://216.73.157.142:443": {
       "first_seen_at": "2026-11-25T08:07:58.535361+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134899+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081973+00:00",
       "consecutive_passes": 0,
-      "total_checks": 7,
+      "total_checks": 8,
       "total_passes": 1,
       "avg_latency_ms": 796.7,
       "last_pass_at": "2026-11-25T08:07:58.535361+00:00"
@@ -10029,9 +9163,9 @@
     },
     "shadowsocks://135.148.42.13:8388": {
       "first_seen_at": "2026-11-25T08:07:58.535903+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135089+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082670+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 2,
       "avg_latency_ms": 274.3,
       "last_pass_at": "2026-11-29T06:59:54.687324+00:00"
@@ -10137,9 +9271,9 @@
     },
     "hysteria2://128.254.186.57:13337": {
       "first_seen_at": "2026-11-26T07:57:23.495724+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134928+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 6,
+      "last_seen_at": "2026-12-02T21:16:34.081890+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 7,
       "total_passes": 4,
       "avg_latency_ms": 766.0,
       "last_pass_at": "2026-12-01T15:42:46.134928+00:00"
@@ -10219,9 +9353,9 @@
     },
     "shadowsocks://178.162.254.38:8388": {
       "first_seen_at": "2026-11-26T07:57:23.495789+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135111+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082185+00:00",
       "consecutive_passes": 0,
-      "total_checks": 6,
+      "total_checks": 7,
       "total_passes": 3,
       "avg_latency_ms": 769.4,
       "last_pass_at": "2026-11-30T07:48:11.924440+00:00"
@@ -10236,9 +9370,9 @@
     },
     "hysteria2://uk-tube-01.stre4m.net:13337": {
       "first_seen_at": "2026-11-26T07:57:23.495800+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134815+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081852+00:00",
       "consecutive_passes": 0,
-      "total_checks": 6,
+      "total_checks": 7,
       "total_passes": 3,
       "avg_latency_ms": 849.1,
       "last_pass_at": "2026-11-29T06:59:54.686950+00:00"
@@ -10341,9 +9475,9 @@
     },
     "vless://mintleaf.moltex.click:443": {
       "first_seen_at": "2026-11-26T07:57:23.495881+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135220+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082176+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -10406,12 +9540,12 @@
     },
     "vless://free.server.darknetlk.com:443": {
       "first_seen_at": "2026-11-26T07:57:23.495911+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687487+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 2,
-      "total_passes": 1,
-      "avg_latency_ms": 762.2,
-      "last_pass_at": "2026-11-26T07:57:23.495911+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082296+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 3,
+      "total_passes": 2,
+      "avg_latency_ms": 753.2,
+      "last_pass_at": "2026-12-02T21:16:34.082296+00:00"
     },
     "vless://saas.sin.fan:2087": {
       "first_seen_at": "2026-11-26T07:57:23.495914+00:00",
@@ -10748,9 +9882,9 @@
     },
     "shadowsocks://193.108.116.98:19999": {
       "first_seen_at": "2026-11-26T07:57:23.496096+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924942+00:00",
-      "consecutive_passes": 2,
-      "total_checks": 2,
+      "last_seen_at": "2026-12-02T21:16:34.082566+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 3,
       "total_passes": 2,
       "avg_latency_ms": 470.9,
       "last_pass_at": "2026-11-30T07:48:11.924942+00:00"
@@ -10929,9 +10063,9 @@
     },
     "vmess://38.91.106.182:1270": {
       "first_seen_at": "2026-11-27T07:58:16.325809+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924450+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082093+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -10945,9 +10079,9 @@
     },
     "vmess://162.251.62.31:1270": {
       "first_seen_at": "2026-11-27T07:58:16.325861+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924353+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082117+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -11034,9 +10168,9 @@
     },
     "hysteria2://185.200.199.179:54706": {
       "first_seen_at": "2026-11-27T07:58:16.325957+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134945+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082054+00:00",
       "consecutive_passes": 0,
-      "total_checks": 4,
+      "total_checks": 5,
       "total_passes": 3,
       "avg_latency_ms": 676.3,
       "last_pass_at": "2026-11-30T07:48:11.924195+00:00"
@@ -11051,9 +10185,9 @@
     },
     "vmess://67.220.74.188:1270": {
       "first_seen_at": "2026-11-27T07:58:16.325964+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924291+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082182+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -11500,9 +10634,9 @@
     },
     "vless://ddddddd.260920-1.kdns.fr:443": {
       "first_seen_at": "2026-11-27T07:58:16.326309+00:00",
-      "last_seen_at": "2026-11-27T07:58:16.326309+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082569+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -11631,12 +10765,12 @@
     },
     "shadowsocks://193.29.139.198:8080": {
       "first_seen_at": "2026-11-27T07:58:16.326467+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135751+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 5,
-      "total_passes": 4,
-      "avg_latency_ms": 464.9,
-      "last_pass_at": "2026-11-30T07:48:11.925005+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082792+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 6,
+      "total_passes": 5,
+      "avg_latency_ms": 485.9,
+      "last_pass_at": "2026-12-02T21:16:34.082792+00:00"
     },
     "shadowsocks://038b7750485a79a0.lebufflonfermegroup.us:40012": {
       "first_seen_at": "2026-11-27T07:58:16.326473+00:00",
@@ -11698,12 +10832,12 @@
     },
     "shadowsocks://151.241.19.36:19999": {
       "first_seen_at": "2026-11-27T07:58:16.326532+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135760+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 426.9,
-      "last_pass_at": "2026-12-01T15:42:46.135760+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082745+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 4,
+      "total_passes": 3,
+      "avg_latency_ms": 439.8,
+      "last_pass_at": "2026-12-02T21:16:34.082745+00:00"
     },
     "shadowsocks://038b7750485a79a0.lebufflonfermegroup.us:22061": {
       "first_seen_at": "2026-11-27T07:58:16.326535+00:00",
@@ -11739,9 +10873,9 @@
     },
     "hysteria2://nemazu.grandserver8.ir:8445": {
       "first_seen_at": "2026-11-28T07:28:14.439569+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134754+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081781+00:00",
       "consecutive_passes": 0,
-      "total_checks": 4,
+      "total_checks": 5,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -11928,9 +11062,9 @@
     },
     "vless://82.152.18.32:443": {
       "first_seen_at": "2026-11-28T07:28:14.439821+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924512+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082610+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -11952,9 +11086,9 @@
     },
     "vless://104.16.244.34:2053": {
       "first_seen_at": "2026-11-28T07:28:14.439841+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924723+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082499+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12025,9 +11159,9 @@
     },
     "vless://doccity.ir:443": {
       "first_seen_at": "2026-11-28T07:28:14.439910+00:00",
-      "last_seen_at": "2026-11-28T07:28:14.439910+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082305+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12066,9 +11200,9 @@
     },
     "vless://147.93.171.8:8443": {
       "first_seen_at": "2026-11-28T07:28:14.439923+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924394+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082307+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12353,9 +11487,9 @@
     },
     "vless://r.260920-006.ccwu.cc:443": {
       "first_seen_at": "2026-11-28T07:28:14.440117+00:00",
-      "last_seen_at": "2026-11-28T07:28:14.440117+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082623+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12442,12 +11576,12 @@
     },
     "vless://hw7.jirjirakirani.com:993": {
       "first_seen_at": "2026-11-29T06:59:54.687151+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687151+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 878.3,
-      "last_pass_at": "2026-11-29T06:59:54.687151+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082358+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 907.8,
+      "last_pass_at": "2026-12-02T21:16:34.082358+00:00"
     },
     "hysteria2://3.38.117.53:443": {
       "first_seen_at": "2026-11-29T06:59:54.687158+00:00",
@@ -12500,12 +11634,12 @@
     },
     "hysteria2://128.254.186.163:13337": {
       "first_seen_at": "2026-11-29T06:59:54.687231+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135054+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 3,
-      "total_passes": 2,
-      "avg_latency_ms": 736.8,
-      "last_pass_at": "2026-12-01T15:42:46.135054+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082150+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 4,
+      "total_passes": 3,
+      "avg_latency_ms": 771.1,
+      "last_pass_at": "2026-12-02T21:16:34.082150+00:00"
     },
     "vless://185.191.118.33:443": {
       "first_seen_at": "2026-11-29T06:59:54.687237+00:00",
@@ -12533,9 +11667,9 @@
     },
     "hysteria2://185.94.180.102:8080": {
       "first_seen_at": "2026-11-29T06:59:54.687267+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134810+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082005+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12558,9 +11692,9 @@
     },
     "hysteria2://85.8.201.247:443": {
       "first_seen_at": "2026-11-29T06:59:54.687279+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134883+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081934+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12656,9 +11790,9 @@
     },
     "vless://185.16.110.62:2052": {
       "first_seen_at": "2026-11-29T06:59:54.687376+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924494+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082448+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12729,9 +11863,9 @@
     },
     "vless://sandstone.gerqix.online:443": {
       "first_seen_at": "2026-11-29T06:59:54.687423+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924611+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082592+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12745,9 +11879,9 @@
     },
     "vless://85.208.86.68:443": {
       "first_seen_at": "2026-11-29T06:59:54.687433+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135392+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082179+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12940,17 +12074,17 @@
     },
     "vless://108.158.198.2:443": {
       "first_seen_at": "2026-11-29T06:59:54.687538+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135475+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082433+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "vless://196.240.125.12:8443": {
       "first_seen_at": "2026-11-29T06:59:54.687543+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924397+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082346+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -12996,9 +12130,9 @@
     },
     "trojan://sclass-01.catcat321.com:20018": {
       "first_seen_at": "2026-11-29T06:59:54.687593+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687593+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082635+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13061,12 +12195,12 @@
     },
     "shadowsocks://141.98.101.179:443": {
       "first_seen_at": "2026-11-29T06:59:54.687674+00:00",
-      "last_seen_at": "2026-11-29T06:59:54.687674+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 447.3,
-      "last_pass_at": "2026-11-29T06:59:54.687674+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082613+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 452.6,
+      "last_pass_at": "2026-12-02T21:16:34.082613+00:00"
     },
     "shadowsocks://49.254.204.134:1774": {
       "first_seen_at": "2026-11-29T06:59:54.687680+00:00",
@@ -13104,19 +12238,20 @@
     },
     "shadowsocks://211.233.33.228:8388": {
       "first_seen_at": "2026-11-29T06:59:54.687766+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135781+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082789+00:00",
       "consecutive_passes": 0,
-      "total_checks": 3,
+      "total_checks": 4,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "shadowsocks://47.254.170.95:443": {
       "first_seen_at": "2026-11-29T06:59:54.687773+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135631+00:00",
-      "consecutive_passes": 0,
-      "total_checks": 3,
-      "total_passes": 0,
-      "avg_latency_ms": 0.0
+      "last_seen_at": "2026-12-02T21:16:34.082698+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 4,
+      "total_passes": 1,
+      "avg_latency_ms": 643.3,
+      "last_pass_at": "2026-12-02T21:16:34.082698+00:00"
     },
     "vless://31.56.18.99:443": {
       "first_seen_at": "2026-11-30T07:48:11.924203+00:00",
@@ -13128,9 +12263,9 @@
     },
     "hysteria2://81.12.32.46:2083": {
       "first_seen_at": "2026-11-30T07:48:11.924217+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134835+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081909+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13144,9 +12279,9 @@
     },
     "hysteria2://213.165.32.210:8443": {
       "first_seen_at": "2026-11-30T07:48:11.924268+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134977+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082026+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13177,9 +12312,9 @@
     },
     "hysteria2://es2b.h1cloud.club:25232": {
       "first_seen_at": "2026-11-30T07:48:11.924318+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.134922+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082084+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13209,9 +12344,9 @@
     },
     "vmess://67.220.95.49:1270": {
       "first_seen_at": "2026-11-30T07:48:11.924365+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924365+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082169+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13305,9 +12440,9 @@
     },
     "vless://dddddddd.as2-0.kdns.fr:443": {
       "first_seen_at": "2026-11-30T07:48:11.924482+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924482+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082580+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13451,9 +12586,9 @@
     },
     "vless://104.16.148.244:443": {
       "first_seen_at": "2026-11-30T07:48:11.924564+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135372+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082604+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13635,9 +12770,9 @@
     },
     "vless://194.233.67.103:2053": {
       "first_seen_at": "2026-11-30T07:48:11.924674+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924674+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082384+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13659,9 +12794,9 @@
     },
     "vless://201.34.129.176:443": {
       "first_seen_at": "2026-11-30T07:48:11.924718+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135291+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082418+00:00",
       "consecutive_passes": 0,
-      "total_checks": 2,
+      "total_checks": 3,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -13782,12 +12917,12 @@
     },
     "shadowsocks://8.216.8.185:5555": {
       "first_seen_at": "2026-11-30T07:48:11.924818+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924818+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 491.4,
-      "last_pass_at": "2026-11-30T07:48:11.924818+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082583+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 623.7,
+      "last_pass_at": "2026-12-02T21:16:34.082583+00:00"
     },
     "shadowsocks://82.38.31.214:8080": {
       "first_seen_at": "2026-11-30T07:48:11.924825+00:00",
@@ -13809,9 +12944,9 @@
     },
     "shadowsocks://216.105.168.18:443": {
       "first_seen_at": "2026-11-30T07:48:11.924935+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924935+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
+      "last_seen_at": "2026-12-02T21:16:34.082625+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 2,
       "total_passes": 1,
       "avg_latency_ms": 50.1,
       "last_pass_at": "2026-11-30T07:48:11.924935+00:00"
@@ -13843,20 +12978,20 @@
     },
     "shadowsocks://47.254.143.169:443": {
       "first_seen_at": "2026-11-30T07:48:11.924977+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924977+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082758+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "shadowsocks://108.181.121.170:443": {
       "first_seen_at": "2026-11-30T07:48:11.924995+00:00",
-      "last_seen_at": "2026-11-30T07:48:11.924995+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 535.0,
-      "last_pass_at": "2026-11-30T07:48:11.924995+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082664+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 641.9,
+      "last_pass_at": "2026-12-02T21:16:34.082664+00:00"
     },
     "shadowsocks://dlyqv8kg.jhm.qwer123.net:36610": {
       "first_seen_at": "2026-11-30T07:48:11.924999+00:00",
@@ -14000,12 +13135,12 @@
     },
     "vless://46.62.152.237:8009": {
       "first_seen_at": "2026-12-01T15:42:46.135006+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135006+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
-      "total_passes": 1,
-      "avg_latency_ms": 962.3,
-      "last_pass_at": "2026-12-01T15:42:46.135006+00:00"
+      "last_seen_at": "2026-12-02T21:16:34.082256+00:00",
+      "consecutive_passes": 2,
+      "total_checks": 2,
+      "total_passes": 2,
+      "avg_latency_ms": 927.8,
+      "last_pass_at": "2026-12-02T21:16:34.082256+00:00"
     },
     "hysteria2://144.31.148.87:443": {
       "first_seen_at": "2026-12-01T15:42:46.135028+00:00",
@@ -14017,17 +13152,17 @@
     },
     "hysteria2://128.140.7.223:30000": {
       "first_seen_at": "2026-12-01T15:42:46.135038+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135038+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081949+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
     "hysteria2://51.15.19.206:8443": {
       "first_seen_at": "2026-12-01T15:42:46.135041+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135041+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082030+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14049,9 +13184,9 @@
     },
     "vmess://186.190.215.4:1270": {
       "first_seen_at": "2026-12-01T15:42:46.135072+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135072+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082533+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14089,9 +13224,9 @@
     },
     "vless://tpll.sublinkplas.ir:12190": {
       "first_seen_at": "2026-12-01T15:42:46.135117+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135117+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082016+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14121,9 +13256,9 @@
     },
     "hysteria2://48.102.214.173:4444": {
       "first_seen_at": "2026-12-01T15:42:46.135145+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135145+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082011+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14162,9 +13297,9 @@
     },
     "hysteria2://128.254.186.213:13337": {
       "first_seen_at": "2026-12-01T15:42:46.135172+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135172+00:00",
-      "consecutive_passes": 1,
-      "total_checks": 1,
+      "last_seen_at": "2026-12-02T21:16:34.081915+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 2,
       "total_passes": 1,
       "avg_latency_ms": 921.4,
       "last_pass_at": "2026-12-01T15:42:46.135172+00:00"
@@ -14179,9 +13314,9 @@
     },
     "hysteria2://94.249.225.71:443": {
       "first_seen_at": "2026-12-01T15:42:46.135180+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135180+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082111+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14227,9 +13362,9 @@
     },
     "vless://87.120.106.21:443": {
       "first_seen_at": "2026-12-01T15:42:46.135209+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135209+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082515+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14355,9 +13490,9 @@
     },
     "vless://162.159.254.201:443": {
       "first_seen_at": "2026-12-01T15:42:46.135309+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135309+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082242+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14564,9 +13699,9 @@
     },
     "vless://www.speedtest.net:8443": {
       "first_seen_at": "2026-12-01T15:42:46.135435+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135435+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082323+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14596,9 +13731,9 @@
     },
     "trojan://64.110.70.64:443": {
       "first_seen_at": "2026-12-01T15:42:46.135448+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135448+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082512+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14660,9 +13795,9 @@
     },
     "trojan://www.wto.org:8443": {
       "first_seen_at": "2026-12-01T15:42:46.135504+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135504+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082641+00:00",
       "consecutive_passes": 0,
-      "total_checks": 1,
+      "total_checks": 2,
       "total_passes": 0,
       "avg_latency_ms": 0.0
     },
@@ -14710,11 +13845,958 @@
     },
     "shadowsocks://47.254.171.1:443": {
       "first_seen_at": "2026-12-01T15:42:46.135748+00:00",
-      "last_seen_at": "2026-12-01T15:42:46.135748+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082742+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 2,
+      "total_passes": 1,
+      "avg_latency_ms": 776.6,
+      "last_pass_at": "2026-12-02T21:16:34.082742+00:00"
+    },
+    "hysteria2://12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com:443": {
+      "first_seen_at": "2026-12-02T21:16:34.081818+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081818+00:00",
       "consecutive_passes": 0,
       "total_checks": 1,
       "total_passes": 0,
       "avg_latency_ms": 0.0
+    },
+    "hysteria2://7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com:443": {
+      "first_seen_at": "2026-12-02T21:16:34.081868+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081868+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://m3zikxe-g06.jp06-jz-vm0.entry.fr0528.art:28788": {
+      "first_seen_at": "2026-12-02T21:16:34.081875+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081875+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://104.26.14.85:443": {
+      "first_seen_at": "2026-12-02T21:16:34.081919+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081919+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://grw2.sublinkplas.ir:64361": {
+      "first_seen_at": "2026-12-02T21:16:34.081939+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081939+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://172.111.36.244:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.081944+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081944+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://192.46.224.164:20000": {
+      "first_seen_at": "2026-12-02T21:16:34.081954+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081954+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://sevira.helpower.ir:31203": {
+      "first_seen_at": "2026-12-02T21:16:34.081959+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081959+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://162.251.62.35:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.081963+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081963+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://94.183.170.54:443": {
+      "first_seen_at": "2026-12-02T21:16:34.081969+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081969+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://188.114.96.66:2082": {
+      "first_seen_at": "2026-12-02T21:16:34.081978+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081978+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://142.202.48.87:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.081983+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081983+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://136.234.38.2:8450": {
+      "first_seen_at": "2026-12-02T21:16:34.081991+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081991+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://167.233.186.205:443": {
+      "first_seen_at": "2026-12-02T21:16:34.081996+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.081996+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://162.251.60.97:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.082001+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082001+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://45.86.158.248:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082034+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082034+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://167.88.63.47:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.082066+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082066+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://5.35.89.180:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082071+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082071+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://209.9.202.254:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082074+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082074+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://66.81.247.149:2087": {
+      "first_seen_at": "2026-12-02T21:16:34.082078+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082078+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://08ry1f2-g05.jp06-jz-vm0.entry.fr0528.art:28787": {
+      "first_seen_at": "2026-12-02T21:16:34.082081+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082081+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://tg.riotvpn.eu:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082091+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082091+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://42.200.231.107:34567": {
+      "first_seen_at": "2026-12-02T21:16:34.082099+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082099+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://66.163.125.149:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.082105+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082105+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://node.codyplus.app:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082108+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082108+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://nl.alpheratzz.org:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082114+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082114+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://quick.634570.xyz:34567": {
+      "first_seen_at": "2026-12-02T21:16:34.082125+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082125+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://67.220.74.197:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.082130+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082130+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "hysteria2://167.179.34.13:55443": {
+      "first_seen_at": "2026-12-02T21:16:34.082136+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082136+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://169.197.142.68:1270": {
+      "first_seen_at": "2026-12-02T21:16:34.082142+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082142+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://46.203.233.127:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082154+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082154+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "shadowsocks://79.127.184.75:19999": {
+      "first_seen_at": "2026-12-02T21:16:34.082160+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082160+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 567.3,
+      "last_pass_at": "2026-12-02T21:16:34.082160+00:00"
+    },
+    "hysteria2://128.254.186.82:13337": {
+      "first_seen_at": "2026-12-02T21:16:34.082163+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082163+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://87.107.114.56:4652": {
+      "first_seen_at": "2026-12-02T21:16:34.082166+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082166+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://ddddddd.5t-5g.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082187+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082187+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://www.zula.ir:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082218+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082218+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://one.alpheratzz.org:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082232+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082232+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://4tr51f6-g05.jp03-j7-vm0.entry.fr0528.art:21585": {
+      "first_seen_at": "2026-12-02T21:16:34.082236+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082236+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://104.16.68.38:8080": {
+      "first_seen_at": "2026-12-02T21:16:34.082245+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082245+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://196.242.3.9:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082252+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082252+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://dddddd.1x5.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082268+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082268+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://app-ss-95.deep-aispb-analytics.com:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082271+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082271+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://9.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082274+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082274+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://52.221.192.245:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082279+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082279+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://zzz.55-p1.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082285+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082285+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://85.234.83.253:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082287+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082287+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://195.206.235.232:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082300+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082300+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://sssss.55-p1.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082302+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082302+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://fffff.1x5.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082314+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082314+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://45.131.184.173:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082317+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082317+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://ffffff.1x5.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082319+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082319+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://ghosts-spasm.quick-cdn.net:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082326+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082326+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://s.55-p1.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082332+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082332+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://50.7.221.229:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082335+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082335+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://91.199.147.41:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082338+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082338+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://153.52.143.252:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082340+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082340+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://q.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082343+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082343+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://adheres-scruple.quick-cdn.net:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082349+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082349+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://4.232.64.201:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082355+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082355+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://31.59.117.196:9443": {
+      "first_seen_at": "2026-12-02T21:16:34.082366+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082366+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://wwwww.1127-05.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082369+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082369+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://31.76.91.98:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082371+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082371+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://xxxxxx.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082374+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082374+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://v2ray.x0netbot.net:20302": {
+      "first_seen_at": "2026-12-02T21:16:34.082378+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082378+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 544.8,
+      "last_pass_at": "2026-12-02T21:16:34.082378+00:00"
+    },
+    "vless://185.200.66.193:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082391+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082391+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://aaaaaaaa.55-p1.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082394+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082394+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://zzzzz.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082399+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082399+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://144.31.179.240:2053": {
+      "first_seen_at": "2026-12-02T21:16:34.082402+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082402+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://zzzz.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082405+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082405+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://176.100.36.37:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082408+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082408+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://ddddd.r0-6.cc.cd:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082410+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082410+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://154.197.64.252:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082413+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082413+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://81.200.158.26:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082416+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082416+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://qqq.99944444.xyz:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082421+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082421+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://one-for-all.levikogjgfdd.ir:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082423+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082423+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://165.231.157.163:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082430+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082430+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://104.24.91.178:80": {
+      "first_seen_at": "2026-12-02T21:16:34.082435+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082435+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://cccccccc.1129-0.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082438+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082438+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://2.56.120.58:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082440+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082440+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://qqqqqqq.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082443+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082443+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://79.182.70.187:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082451+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082451+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 656.0,
+      "last_pass_at": "2026-12-02T21:16:34.082451+00:00"
+    },
+    "vless://92.242.165.11:2083": {
+      "first_seen_at": "2026-12-02T21:16:34.082457+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082457+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://151.101.129.242:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082460+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082460+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://196.198.111.189:8443": {
+      "first_seen_at": "2026-12-02T21:16:34.082463+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082463+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://ffffffff.1x5.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082465+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082465+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://fibo.netbazshop.ir:2083": {
+      "first_seen_at": "2026-12-02T21:16:34.082468+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082468+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://fbi.gov:80": {
+      "first_seen_at": "2026-12-02T21:16:34.082474+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082474+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://bounded-crammed.video-streams.org:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082476+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082476+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://1.call-me-seyed.ir:8080": {
+      "first_seen_at": "2026-12-02T21:16:34.082479+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082479+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://sssssss.1128-000.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082482+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082482+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://188.225.44.208:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082493+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082493+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "trojan://188.114.96.1:2083": {
+      "first_seen_at": "2026-12-02T21:16:34.082502+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082502+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "trojan://199.232.78.254:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082507+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082507+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://3.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082520+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082520+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "trojan://104.18.35.86:2096": {
+      "first_seen_at": "2026-12-02T21:16:34.082523+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082523+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://5.1127-05.ccwu.cc:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082526+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082526+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://178.105.180.142:4443": {
+      "first_seen_at": "2026-12-02T21:16:34.082528+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082528+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://89.124.92.143:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082531+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082531+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://3.66-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082536+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082536+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://xxx.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082541+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082541+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://de.connfull.org:2053": {
+      "first_seen_at": "2026-12-02T21:16:34.082543+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082543+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://1.55-p1.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082546+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082546+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://x4.topspeedarash.com:42188": {
+      "first_seen_at": "2026-12-02T21:16:34.082549+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082549+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://179.254.166.8:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082557+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082557+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://qqqqqqqq.33-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082563+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082563+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://146.75.117.242:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082574+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082574+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "shadowsocks://82.38.31.165:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082577+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082577+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 511.1,
+      "last_pass_at": "2026-12-02T21:16:34.082577+00:00"
+    },
+    "vless://ooooo.000-3.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082586+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082586+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://46.247.41.18:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082598+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082598+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vless://cc.88-02.kdns.fr:443": {
+      "first_seen_at": "2026-12-02T21:16:34.082617+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082617+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "vmess://192.220.47.85:44441": {
+      "first_seen_at": "2026-12-02T21:16:34.082648+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082648+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 125.7,
+      "last_pass_at": "2026-12-02T21:16:34.082648+00:00"
+    },
+    "shadowsocks://172.111.38.72:19999": {
+      "first_seen_at": "2026-12-02T21:16:34.082652+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082652+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 213.2,
+      "last_pass_at": "2026-12-02T21:16:34.082652+00:00"
+    },
+    "shadowsocks://66.163.125.120:19999": {
+      "first_seen_at": "2026-12-02T21:16:34.082658+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082658+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 254.1,
+      "last_pass_at": "2026-12-02T21:16:34.082658+00:00"
+    },
+    "vmess://172.245.106.236:52080": {
+      "first_seen_at": "2026-12-02T21:16:34.082676+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082676+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 649.2,
+      "last_pass_at": "2026-12-02T21:16:34.082676+00:00"
+    },
+    "shadowsocks://82.38.31.213:8080": {
+      "first_seen_at": "2026-12-02T21:16:34.082726+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082726+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 495.7,
+      "last_pass_at": "2026-12-02T21:16:34.082726+00:00"
+    },
+    "shadowsocks://82.38.31.181:8080": {
+      "first_seen_at": "2026-12-02T21:16:34.082767+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082767+00:00",
+      "consecutive_passes": 0,
+      "total_checks": 1,
+      "total_passes": 0,
+      "avg_latency_ms": 0.0
+    },
+    "shadowsocks://137.184.89.151:19999": {
+      "first_seen_at": "2026-12-02T21:16:34.082782+00:00",
+      "last_seen_at": "2026-12-02T21:16:34.082782+00:00",
+      "consecutive_passes": 1,
+      "total_checks": 1,
+      "total_passes": 1,
+      "avg_latency_ms": 106.2,
+      "last_pass_at": "2026-12-02T21:16:34.082782+00:00"
     }
   }
 }
