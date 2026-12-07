@@ -1,37 +1,9 @@
 {
   "outbounds": [
     {
-      "tag": "United States/Los Angeles [GH:Surfboardv2ra]",
+      "tag": "United States/New York [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "172.235.51.71",
-      "server_port": 443,
-      "uuid": "3c17ead6-201a-4fba-8246-6327b911a1be",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "itunes.apple.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
-          "short_id": "4bf84b30"
-        },
-        "utls": {
-          "enabled": true
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      }
-    },
-    {
-      "tag": "Germany [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "169.40.42.74",
+      "server": "45.144.112.55",
       "server_port": 443,
       "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
       "packet_encoding": "xudp",
@@ -52,21 +24,71 @@
       }
     },
     {
-      "tag": "United States [GH:Surfboardv2ra]",
+      "tag": "United States/Los Angeles [GH:ermaozi/get_s]",
       "type": "vless",
-      "server": "172.96.164.66",
+      "server": "172.235.32.253",
       "server_port": 443,
-      "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+      "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "itunes.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA",
+          "short_id": "ac184496"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      }
+    },
+    {
+      "tag": "The Netherlands/Amsterdam [GH:Surfboardv2ra]",
+      "type": "vless",
+      "server": "147.45.61.144",
+      "server_port": 443,
+      "uuid": "04812b68-47ad-48ee-b96d-ab9127679634",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "usanode.velox-network.org",
+        "server_name": "s2.frenchymyrsep.click",
         "reality": {
           "enabled": true,
-          "public_key": "3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100",
-          "short_id": "a1ab5a56bcca12"
+          "public_key": "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs",
+          "short_id": "b725584749527b07"
+        },
+        "utls": {
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "Germany/Frankfurt am Main [GH:Surfboardv2ra]",
+      "type": "vless",
+      "server": "93.123.101.198",
+      "server_port": 443,
+      "uuid": "a346c521-7a7f-452b-9356-a4893feb5982",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "de14-r.bankai.party",
+        "reality": {
+          "enabled": true,
+          "public_key": "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0"
         },
         "utls": {
           "enabled": true
