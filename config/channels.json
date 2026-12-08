@@ -19,9 +19,10 @@
       "total_nodes_yielded": 0
     },
     "aeon_ff": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-12-07T07:42:37.034827+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.101344+00:00",
       "last_seen_at": "2026-12-07T07:42:37.034827+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -35,6 +36,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "bx666": {
+      "consecutive_failures": 0,
+      "discovered_from": "aeon_ff",
+      "first_seen_at": "2026-12-08T10:42:48.101353+00:00",
+      "last_seen_at": "2026-12-08T10:42:48.101353+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "cztv001": {
       "consecutive_failures": 6,
       "discovered_from": "ripaojiedian",
@@ -45,10 +54,10 @@
       "total_nodes_yielded": 0
     },
     "free_v2ray": {
-      "consecutive_failures": 98,
+      "consecutive_failures": 99,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-07T07:42:36.838320+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.047298+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -108,10 +117,10 @@
       "total_nodes_yielded": 0
     },
     "ripaojiedian": {
-      "consecutive_failures": 98,
+      "consecutive_failures": 99,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-07T07:42:37.034804+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.100391+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -126,46 +135,46 @@
       "total_nodes_yielded": 0
     },
     "tianshiQWQ": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-12-05T07:18:42.521351+00:00",
-      "last_probed_at": "2026-12-07T07:42:36.840704+00:00",
+      "last_probed_at": "2026-12-08T10:42:47.987038+00:00",
       "last_seen_at": "2026-12-05T07:18:42.521351+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "tianshiyaofang": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-12-05T07:18:42.521291+00:00",
-      "last_probed_at": "2026-12-07T07:42:36.948739+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.097510+00:00",
       "last_seen_at": "2026-12-05T07:18:42.521291+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "tianshiyaofang1": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-12-05T07:18:42.521181+00:00",
-      "last_probed_at": "2026-12-07T07:42:36.839692+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.083436+00:00",
       "last_seen_at": "2026-12-05T07:18:42.521181+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "v2list": {
-      "consecutive_failures": 98,
+      "consecutive_failures": 99,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-07T07:42:36.968517+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.100371+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
     },
     "v2ray_free_nodes": {
-      "consecutive_failures": 98,
+      "consecutive_failures": 99,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-07T07:42:36.840691+00:00",
+      "last_probed_at": "2026-12-08T10:42:48.083017+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
