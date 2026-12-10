@@ -19,36 +19,55 @@
       "total_nodes_yielded": 0
     },
     "H7777": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.480085+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.044395+00:00",
       "last_seen_at": "2026-12-09T10:56:36.480085+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
     "H7788": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.479828+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.460573+00:00",
       "last_seen_at": "2026-12-09T10:56:36.479828+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
     "H9777": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.480030+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.209928+00:00",
       "last_seen_at": "2026-12-09T10:56:36.480030+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
+    "HCCYL": {
+      "consecutive_failures": 0,
+      "discovered_from": "H7788",
+      "first_seen_at": "2026-12-10T14:09:51.460604+00:00",
+      "last_seen_at": "2026-12-10T14:09:51.460604+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
+    "PG321": {
+      "consecutive_failures": 0,
+      "discovered_from": "bx666",
+      "first_seen_at": "2026-12-10T14:09:51.403324+00:00",
+      "last_seen_at": "2026-12-10T14:09:51.403324+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "aeon_ff": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-12-07T07:42:37.034827+00:00",
-      "last_probed_at": "2026-12-09T10:56:36.471493+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.284374+00:00",
       "last_seen_at": "2026-12-07T07:42:37.034827+00:00",
-      "status": "candidate",
+      "status": "frozen",
       "total_nodes_yielded": 0
     },
     "aisgk1": {
@@ -61,10 +80,10 @@
       "total_nodes_yielded": 0
     },
     "bx666": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "discovered_from": "aeon_ff",
       "first_seen_at": "2026-12-08T10:42:48.101353+00:00",
-      "last_probed_at": "2026-12-09T10:56:36.479815+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.397839+00:00",
       "last_seen_at": "2026-12-08T10:42:48.101353+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
@@ -79,10 +98,10 @@
       "total_nodes_yielded": 0
     },
     "free_v2ray": {
-      "consecutive_failures": 100,
+      "consecutive_failures": 101,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-09T10:56:36.284770+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.150180+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -132,6 +151,14 @@
       "status": "frozen",
       "total_nodes_yielded": 0
     },
+    "jiubovip": {
+      "consecutive_failures": 0,
+      "discovered_from": "bx666",
+      "first_seen_at": "2026-12-10T14:09:51.397893+00:00",
+      "last_seen_at": "2026-12-10T14:09:51.397893+00:00",
+      "status": "candidate",
+      "total_nodes_yielded": 0
+    },
     "mihajichang2": {
       "consecutive_failures": 15,
       "discovered_from": "ripaojiedian",
@@ -142,12 +169,20 @@
       "total_nodes_yielded": 0
     },
     "ripaojiedian": {
-      "consecutive_failures": 100,
+      "consecutive_failures": 101,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-09T10:56:36.475811+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.305465+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
+      "total_nodes_yielded": 0
+    },
+    "skyyl444": {
+      "consecutive_failures": 0,
+      "discovered_from": "bx666",
+      "first_seen_at": "2026-12-10T14:09:51.403266+00:00",
+      "last_seen_at": "2026-12-10T14:09:51.403266+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "socks": {
@@ -157,6 +192,14 @@
       "last_probed_at": "2026-12-06T07:05:31.943615+00:00",
       "last_seen_at": "2026-09-22T04:33:05.379049+00:00",
       "status": "frozen",
+      "total_nodes_yielded": 0
+    },
+    "svip75": {
+      "consecutive_failures": 0,
+      "discovered_from": "bx666",
+      "first_seen_at": "2026-12-10T14:09:51.403140+00:00",
+      "last_seen_at": "2026-12-10T14:09:51.403140+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "tianshiQWQ": {
@@ -187,27 +230,28 @@
       "total_nodes_yielded": 0
     },
     "tx188": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.479945+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.200665+00:00",
       "last_seen_at": "2026-12-09T10:56:36.479945+00:00",
       "status": "candidate",
       "total_nodes_yielded": 0
     },
     "v2list": {
-      "consecutive_failures": 100,
+      "consecutive_failures": 101,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-09T10:56:36.473260+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.305512+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
     },
     "v2ray_free_nodes": {
-      "consecutive_failures": 100,
+      "consecutive_failures": 101,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-09T10:56:36.188537+00:00",
+      "last_probed_at": "2026-12-10T14:09:51.230412+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
