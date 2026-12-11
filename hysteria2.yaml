@@ -3,24 +3,16 @@ mode: Rule
 proxies:
 - name: 🇩🇪 Germany/Frankfurt am Main [GH:ermaozi/get_s]
   type: hysteria2
-  server: 45.139.196.60
+  server: 45.139.196.59
   port: 443
   password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
   udp: true
-  sni: cache.oneokser.com
-- name: '🇩🇪 Germany/Frankfurt am Main [GH:ermaozi/get_s] #2'
-  type: hysteria2
-  server: 45.139.196.53
-  port: 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  udp: true
-  sni: us.oneokser.com
+  sni: proxy.oneokser.com
 proxy-groups:
 - name: Auto-HY2
   type: url-test
   proxies:
   - 🇩🇪 Germany/Frankfurt am Main [GH:ermaozi/get_s]
-  - '🇩🇪 Germany/Frankfurt am Main [GH:ermaozi/get_s] #2'
   url: https://www.google.com/generate_204
   interval: 300
 rules:
