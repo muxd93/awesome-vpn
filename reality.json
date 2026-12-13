@@ -1,32 +1,31 @@
 {
   "outbounds": [
     {
-      "tag": "United States/New York [GH:barry-far/V2r]",
+      "tag": "United States/Redondo Beach [GH:barry-far/V2r]",
       "type": "vless",
-      "server": "45.144.112.55",
+      "server": "38.145.220.193",
       "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "yahoo.com",
+        "server_name": "www.cloudflare.com",
         "reality": {
           "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
+          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+          "short_id": "446efed1ff571486"
         },
         "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "enabled": true
         }
       }
     },
     {
-      "tag": "The Netherlands/Haarlem [GH:Surfboardv2ra]",
+      "tag": "United States/Hillsboro [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "51.158.206.34",
+      "server": "15.204.97.216",
       "server_port": 23576,
       "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
       "packet_encoding": "xudp",
@@ -41,29 +40,31 @@
           "short_id": "01"
         },
         "utls": {
-          "enabled": true
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "Germany/Frankfurt am Main [GH:barry-far/V2r]",
+      "tag": "United States/San Jose [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "45.145.40.35",
+      "server": "18.144.176.31",
       "server_port": 443,
-      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
+      "uuid": "8251213a-d8d8-4386-990e-eb278943292d",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "deepl.com",
+        "server_name": "www.amd.com",
         "reality": {
           "enabled": true,
-          "public_key": "7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU",
-          "short_id": "0b13a6123f41"
+          "public_key": "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o",
+          "short_id": "99d2b87fbd"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     }
