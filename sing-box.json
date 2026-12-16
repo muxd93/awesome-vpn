@@ -59,52 +59,6 @@
       }
     },
     {
-      "tag": "United States/New York [GH:barry-far/V2r]",
-      "type": "vless",
-      "server": "45.144.112.55",
-      "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "yahoo.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "United States/Ashburn [GH:Mahdi0024/Pro]",
-      "type": "vless",
-      "server": "5.161.29.23",
-      "server_port": 443,
-      "uuid": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "www.python.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
-          "short_id": "f79125b987dc2e81"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "United States/Hillsboro [GH:Surfboardv2ra]",
       "type": "vless",
       "server": "15.204.97.219",
@@ -128,65 +82,138 @@
       }
     },
     {
-      "tag": "The Netherlands [GH:Surfboardv2ra]",
+      "tag": "United States/North Bergen [GH:Surfboardv2ra]",
+      "type": "vless",
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "aws.amazon.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "The Netherlands/Haarlem [GH:Surfboardv2ra]",
+      "type": "vless",
+      "server": "51.158.206.26",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "fuck.rkn",
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "United States/New York [GH:Surfboardv2ra]",
       "type": "shadowsocks",
-      "server": "193.29.139.235",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "tag": "United States [GH:ermaozi/get_s]",
-      "type": "hysteria2",
-      "server": "47.89.232.46",
-      "server_port": 8443,
-      "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
-      "up_mbps": 10,
-      "down_mbps": 100,
-      "tls": {
-        "enabled": true,
-        "server_name": "hysteria2.local",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
-      "tag": "United States [GH:ermaozi/get_s] #2",
-      "type": "hysteria2",
-      "server": "sync.lvregina.top",
-      "server_port": 34433,
-      "password": "ZdckBHkteo9SFxcbcz7dVPw1",
-      "up_mbps": 10,
-      "down_mbps": 100,
-      "tls": {
-        "enabled": true,
-        "server_name": "sync.lvregina.top",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
+      "server": "200.102.179.179",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
     },
     {
       "tag": "United Kingdom [GH:Surfboardv2ra]",
       "type": "shadowsocks",
-      "server": "82.38.31.66",
+      "server": "82.38.31.61",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "United States/Atlanta [GH:barry-far/V2r]",
+      "tag": "United Kingdom [GH:Surfboardv2ra] #2",
       "type": "shadowsocks",
-      "server": "149.40.57.134",
+      "server": "82.38.31.46",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "tag": "Austria/Vienna [GH:Surfboardv2ra]",
+      "type": "shadowsocks",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
+      "tag": "United States/Miami [GH:barry-far/V2r]",
+      "type": "shadowsocks",
+      "server": "193.151.160.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "Germany/Frankfurt am Main [GH:Surfboardv2ra]",
+      "tag": "United States/Atlanta [GH:Surfboardv2ra]",
+      "type": "vmess",
+      "server": "68.67.199.78",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "xmfhlpy.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "United States/Atlanta [GH:Surfboardv2ra] #2",
+      "type": "shadowsocks",
+      "server": "185.215.132.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "United States/Los Angeles [GH:Surfboardv2ra]",
+      "type": "tuic",
+      "server": "179.254.94.184",
+      "server_port": 8444,
+      "uuid": "c6898f49-359a-4211-b2f2-dad8af91ecf8",
+      "password": "bcbc51ba0a32e30cfd675ebfe9116db2",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
+      "zero_rtt_handshake": false,
+      "heartbeat": "10s",
+      "tls": {
+        "enabled": true,
+        "alpn": [
+          "h3"
+        ],
+        "insecure": true,
+        "server_name": "www.bing.com"
+      }
+    },
+    {
+      "tag": "Germany/Frankfurt am Main [GH:barry-far/V2r]",
       "type": "shadowsocks",
       "server": "185.176.204.18",
       "server_port": 19999,
@@ -196,50 +223,90 @@
     {
       "tag": "United Kingdom [GH:barry-far/V2r]",
       "type": "shadowsocks",
-      "server": "82.38.31.215",
+      "server": "82.38.31.187",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "United Kingdom [GH:Surfboardv2ra] #2",
+      "tag": "United Kingdom [GH:Surfboardv2ra] #3",
       "type": "shadowsocks",
-      "server": "82.38.31.62",
+      "server": "82.38.31.157",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "tag": "United Kingdom [GH:Surfboardv2ra] #3",
+      "tag": "United States/Santa Clara [GH:Mahdi0024/Pro]",
       "type": "shadowsocks",
-      "server": "82.38.31.193",
+      "server": "137.184.89.151",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "United States/Atlanta [GH:Surfboardv2ra] #3",
+      "type": "shadowsocks",
+      "server": "149.40.57.133",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "United Kingdom [GH:Surfboardv2ra] #4",
+      "type": "shadowsocks",
+      "server": "82.38.31.210",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "tag": "The Netherlands/Amsterdam [GH:Mahdi0024/Pro]",
+      "tag": "United Kingdom [GH:barry-far/V2r] #2",
       "type": "shadowsocks",
-      "server": "140.82.56.38",
-      "server_port": 8388,
+      "server": "82.38.31.208",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "United Kingdom [GH:barry-far/V2r] #3",
+      "type": "shadowsocks",
+      "server": "82.38.31.199",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "United Kingdom [GH:Surfboardv2ra] #5",
+      "type": "shadowsocks",
+      "server": "82.38.31.202",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "United States/Chicago [GH:barry-far/V2r]",
+      "type": "shadowsocks",
+      "server": "216.106.178.169",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "iOaIXNsQXVIxwmkY"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "Germany/Nuremberg [GH:Surfboardv2ra]",
+      "tag": "United Kingdom/London [GH:Surfboardv2ra]",
       "type": "shadowsocks",
-      "server": "88.198.75.112",
-      "server_port": 35184,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo="
+      "server": "198.244.202.215",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "tag": "Japan/Inzai [GH:Surfboardv2ra]",
+      "tag": "Sweden/Stockholm [GH:Surfboardv2ra]",
       "type": "shadowsocks",
-      "server": "jpa.123069.xyz",
-      "server_port": 53758,
-      "method": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
+      "server": "45.159.13.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "urltest",
@@ -247,21 +314,29 @@
       "outbounds": [
         "United States/Los Angeles [GH:Mahdi0024/Pro]",
         "United States/Los Angeles [GH:Mahdi0024/Pro] #2",
-        "United States/New York [GH:barry-far/V2r]",
-        "United States/Ashburn [GH:Mahdi0024/Pro]",
         "United States/Hillsboro [GH:Surfboardv2ra]",
-        "The Netherlands [GH:Surfboardv2ra]",
-        "United States [GH:ermaozi/get_s]",
-        "United States [GH:ermaozi/get_s] #2",
+        "United States/North Bergen [GH:Surfboardv2ra]",
+        "The Netherlands/Haarlem [GH:Surfboardv2ra]",
+        "United States/New York [GH:Surfboardv2ra]",
         "United Kingdom [GH:Surfboardv2ra]",
-        "United States/Atlanta [GH:barry-far/V2r]",
-        "Germany/Frankfurt am Main [GH:Surfboardv2ra]",
-        "United Kingdom [GH:barry-far/V2r]",
         "United Kingdom [GH:Surfboardv2ra] #2",
+        "Austria/Vienna [GH:Surfboardv2ra]",
+        "United States/Miami [GH:barry-far/V2r]",
+        "United States/Atlanta [GH:Surfboardv2ra]",
+        "United States/Atlanta [GH:Surfboardv2ra] #2",
+        "United States/Los Angeles [GH:Surfboardv2ra]",
+        "Germany/Frankfurt am Main [GH:barry-far/V2r]",
+        "United Kingdom [GH:barry-far/V2r]",
         "United Kingdom [GH:Surfboardv2ra] #3",
-        "The Netherlands/Amsterdam [GH:Mahdi0024/Pro]",
-        "Germany/Nuremberg [GH:Surfboardv2ra]",
-        "Japan/Inzai [GH:Surfboardv2ra]"
+        "United States/Santa Clara [GH:Mahdi0024/Pro]",
+        "United States/Atlanta [GH:Surfboardv2ra] #3",
+        "United Kingdom [GH:Surfboardv2ra] #4",
+        "United Kingdom [GH:barry-far/V2r] #2",
+        "United Kingdom [GH:barry-far/V2r] #3",
+        "United Kingdom [GH:Surfboardv2ra] #5",
+        "United States/Chicago [GH:barry-far/V2r]",
+        "United Kingdom/London [GH:Surfboardv2ra]",
+        "Sweden/Stockholm [GH:Surfboardv2ra]"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m",

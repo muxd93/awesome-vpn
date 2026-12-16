@@ -1,28 +1,11 @@
 port: 7890
 mode: Rule
-proxies:
-- name: 🇺🇸 United States [GH:ermaozi/get_s]
-  type: hysteria2
-  server: 47.89.232.46
-  port: 8443
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  udp: true
-  sni: hysteria2.local
-  skip-cert-verify: true
-- name: '🇺🇸 United States [GH:ermaozi/get_s] #2'
-  type: hysteria2
-  server: sync.lvregina.top
-  port: 34433
-  password: ZdckBHkteo9SFxcbcz7dVPw1
-  udp: true
-  sni: sync.lvregina.top
-  skip-cert-verify: true
+proxies: []
 proxy-groups:
 - name: Auto-HY2
   type: url-test
   proxies:
-  - 🇺🇸 United States [GH:ermaozi/get_s]
-  - '🇺🇸 United States [GH:ermaozi/get_s] #2'
+  - DIRECT
   url: https://www.google.com/generate_204
   interval: 300
 rules:
