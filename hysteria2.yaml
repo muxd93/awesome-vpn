@@ -1,27 +1,6 @@
 port: 7890
 mode: Rule
 proxies:
-- name: 🇩🇪 Germany/Berlin [GH:ermaozi/get_s]
-  type: hysteria2
-  server: 31.58.118.183
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  sni: dc1.evilnet.lat
-- name: '🇩🇪 Germany/Berlin [GH:ermaozi/get_s] #2'
-  type: hysteria2
-  server: dc1.evilnet.lat
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  skip-cert-verify: true
-- name: 🇳🇱 The Netherlands/Amsterdam [GH:ermaozi/get_s]
-  type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  udp: true
-  sni: 171.22.183.158
 - name: 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
   type: hysteria2
   server: 179.254.94.184
@@ -33,9 +12,6 @@ proxy-groups:
 - name: Auto-HY2
   type: url-test
   proxies:
-  - 🇩🇪 Germany/Berlin [GH:ermaozi/get_s]
-  - '🇩🇪 Germany/Berlin [GH:ermaozi/get_s] #2'
-  - 🇳🇱 The Netherlands/Amsterdam [GH:ermaozi/get_s]
   - 🇺🇸 United States/Los Angeles [GH:ermaozi/get_s]
   url: https://www.google.com/generate_204
   interval: 300

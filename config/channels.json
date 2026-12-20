@@ -19,28 +19,28 @@
       "total_nodes_yielded": 0
     },
     "H7777": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.480085+00:00",
-      "last_probed_at": "2026-12-12T14:33:52.982535+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.221865+00:00",
       "last_seen_at": "2026-12-09T10:56:36.480085+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
     },
     "H7788": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.479828+00:00",
-      "last_probed_at": "2026-12-12T14:33:53.042028+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.472302+00:00",
       "last_seen_at": "2026-12-09T10:56:36.479828+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
     },
     "H9777": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.480030+00:00",
-      "last_probed_at": "2026-12-12T14:33:52.899666+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.220961+00:00",
       "last_seen_at": "2026-12-09T10:56:36.480030+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
@@ -100,12 +100,20 @@
       "total_nodes_yielded": 0
     },
     "free_v2ray": {
-      "consecutive_failures": 110,
+      "consecutive_failures": 111,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-19T04:50:51.832091+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.219592+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
+      "total_nodes_yielded": 0
+    },
+    "h9777": {
+      "consecutive_failures": 0,
+      "discovered_from": "H7788",
+      "first_seen_at": "2026-12-20T04:39:58.472325+00:00",
+      "last_seen_at": "2026-12-20T04:39:58.472325+00:00",
+      "status": "candidate",
       "total_nodes_yielded": 0
     },
     "hgmanju": {
@@ -172,10 +180,10 @@
       "total_nodes_yielded": 0
     },
     "ripaojiedian": {
-      "consecutive_failures": 110,
+      "consecutive_failures": 111,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-19T04:50:51.970318+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.343693+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
@@ -235,37 +243,37 @@
       "total_nodes_yielded": 0
     },
     "tx188": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "discovered_from": "bx666",
       "first_seen_at": "2026-12-09T10:56:36.479945+00:00",
-      "last_probed_at": "2026-12-12T14:33:52.901395+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.221552+00:00",
       "last_seen_at": "2026-12-09T10:56:36.479945+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
     },
     "v2list": {
-      "consecutive_failures": 110,
+      "consecutive_failures": 111,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-19T04:50:51.895072+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.275851+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
     },
     "v2ray_free_nodes": {
-      "consecutive_failures": 110,
+      "consecutive_failures": 111,
       "discovered_from": "seed",
       "first_seen_at": "2026-09-04T00:00:00Z",
-      "last_probed_at": "2026-12-19T04:50:54.075765+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.221559+00:00",
       "last_seen_at": "2026-09-04T00:00:00Z",
       "status": "active",
       "total_nodes_yielded": 0
     },
     "yi1218": {
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "discovered_from": "ripaojiedian",
       "first_seen_at": "2026-09-21T04:37:00.719076+00:00",
-      "last_probed_at": "2026-12-12T14:33:52.804162+00:00",
+      "last_probed_at": "2026-12-20T04:39:58.220950+00:00",
       "last_seen_at": "2026-09-21T04:37:00.719076+00:00",
       "status": "frozen",
       "total_nodes_yielded": 0
