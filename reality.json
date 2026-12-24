@@ -1,7 +1,7 @@
 {
   "outbounds": [
     {
-      "tag": "United States/New York [GH:barry-far/V2r]",
+      "tag": "United States/New York [GH:Surfboardv2ra]",
       "type": "vless",
       "server": "45.144.112.55",
       "server_port": 443,
@@ -23,52 +23,7 @@
       }
     },
     {
-      "tag": "Germany/Frankfurt am Main [GH:barry-far/V2r]",
-      "type": "vless",
-      "server": "79.127.141.110",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
       "tag": "The Netherlands/Haarlem [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "51.158.206.26",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "fuck.rkn",
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        },
-        "utls": {
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "The Netherlands/Haarlem [GH:Surfboardv2ra] #2",
       "type": "vless",
       "server": "51.158.206.34",
       "server_port": 23576,
@@ -85,47 +40,49 @@
           "short_id": "01"
         },
         "utls": {
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "France/Paris [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "62.210.91.2",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "fuck.rkn",
-        "reality": {
           "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        },
-        "utls": {
-          "enabled": true
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "Germany [GH:Surfboardv2ra]",
+      "tag": "Germany/Berlin [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "193.148.253.75",
+      "server": "104.224.47.183",
       "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "uuid": "67289a8d-0af5-40cb-84ba-8574bf65650e",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "f0d7aft.nl13.h1clayd.click",
+        "server_name": "mother-earth.fyi",
         "reality": {
           "enabled": true,
-          "public_key": "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI",
-          "short_id": "8956c57cb4c4f8d2"
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "Germany/Frankfurt am Main [GH:Surfboardv2ra]",
+      "type": "vless",
+      "server": "178.208.186.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         },
         "utls": {
           "enabled": true
@@ -133,9 +90,9 @@
       }
     },
     {
-      "tag": "United Kingdom [GH:Surfboardv2ra]",
+      "tag": "United States/Dallas [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "leviko-gb4306.shopingggg.ir",
+      "server": "95.173.217.120",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -150,81 +107,12 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         },
         "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "Spain/Madrid [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "80.174.120.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "Luxembourg [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "leviko-lu9294.shopingggg.ir",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "enabled": true
         }
       }
     },
     {
       "tag": "Ukraine [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "188.191.111.17",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "Ukraine [GH:Surfboardv2ra] #2",
       "type": "vless",
       "server": "185.164.175.115",
       "server_port": 52014,
@@ -247,9 +135,9 @@
       }
     },
     {
-      "tag": "Switzerland/Zurich [GH:Surfboardv2ra]",
+      "tag": "United States/Chicago [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "178.83.209.61",
+      "server": "38.64.138.51",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -270,9 +158,9 @@
       }
     },
     {
-      "tag": "France/Paris [GH:Surfboardv2ra] #2",
+      "tag": "United States [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "178.92.58.16",
+      "server": "45.43.206.43",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -285,28 +173,6 @@
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "Germany/Frankfurt am Main [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "de.jichang.pp.ua",
-      "server_port": 26261,
-      "uuid": "0a66dfee-7f0c-4a19-b2de-ba632facc32e",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "www.cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg"
         },
         "utls": {
           "enabled": true,
