@@ -1,21 +1,20 @@
 {
   "outbounds": [
     {
-      "tag": "United States/New York [GH:Surfboardv2ra]",
+      "tag": "United States/Ashburn [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "45.144.112.55",
+      "server": "140.174.186.5",
       "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+      "uuid": "80183e62-bbbf-44bc-bf61-b668f0e4bbb4",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "yahoo.com",
+        "server_name": "www.cloudflare.com",
         "reality": {
           "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
+          "public_key": "q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U",
+          "short_id": "f26d7bf37d722479"
         },
         "utls": {
           "enabled": true
@@ -23,99 +22,9 @@
       }
     },
     {
-      "tag": "United Kingdom [GH:Surfboardv2ra]",
+      "tag": "United States/Atlanta [GH:Surfboardv2ra]",
       "type": "vless",
-      "server": "194.164.31.175",
-      "server_port": 443,
-      "uuid": "3c82bbe9-ad4c-4c13-a0d7-da693881b02f",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "apple.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E",
-          "short_id": "a8f46df4"
-        },
-        "utls": {
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "United States/Hillsboro [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "15.204.97.216",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "fuck.rkn",
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "The Netherlands/Haarlem [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "51.158.206.34",
-      "server_port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "fuck.rkn",
-        "reality": {
-          "enabled": true,
-          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "short_id": "01"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "United States/Seattle [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "195.211.96.208",
-      "server_port": 443,
-      "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "usa6.alpaca-community.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "LsbkcJqc1hp5C-k5oaXjKFpE2_OmtbJOOvgpsq8gSH4"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "United States/Miami [GH:Surfboardv2ra]",
-      "type": "vless",
-      "server": "38.91.107.244",
+      "server": "185.215.132.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -130,8 +39,7 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         },
         "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "enabled": true
         }
       }
     }

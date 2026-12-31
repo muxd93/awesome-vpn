@@ -15,7 +15,6 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   udp: true
   sni: dal3.freeguard.org
-  skip-cert-verify: true
 proxy-groups:
 - name: Auto-HY2
   type: url-test
