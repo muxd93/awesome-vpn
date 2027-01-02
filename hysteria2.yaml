@@ -1,11 +1,19 @@
 port: 7890
 mode: Rule
-proxies: []
+proxies:
+- name: 🇺🇸 United States/San Jose [GH:ermaozi/get_s]
+  type: hysteria2
+  server: 23.82.99.162
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  udp: true
+  sni: dal3.freeguard.org
+  skip-cert-verify: true
 proxy-groups:
 - name: Auto-HY2
   type: url-test
   proxies:
-  - DIRECT
+  - 🇺🇸 United States/San Jose [GH:ermaozi/get_s]
   url: https://www.google.com/generate_204
   interval: 300
 rules:
